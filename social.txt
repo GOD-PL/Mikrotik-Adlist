@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-11-29 11:39:55
+# WYGENEROWANO: 2026-11-30 13:07:45
 # KATEGORIA: social
-# RAZEM: 4511
+# RAZEM: 4521
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -628,6 +628,7 @@
 0.0.0.0 applog-useast1a.musical.ly.edgekey.net
 0.0.0.0 applog-useast2a.musical.ly.edgekey.net
 0.0.0.0 applog.musical.ly.edgekey.net
+0.0.0.0 applog.snssdk.com
 0.0.0.0 applog.snssdk.com.w.kunluncan.com
 0.0.0.0 applog.tiktokv.com
 0.0.0.0 argus.byted.org
@@ -1490,10 +1491,12 @@
 0.0.0.0 gcp-ineg.api.snapchat.com
 0.0.0.0 gcp.api.snapchat.com
 0.0.0.0 gecko-cold.snssdk.com
+0.0.0.0 gecko-hl.snssdk.com
 0.0.0.0 gecko-hl.snssdk.com.w.kunluncan.com
 0.0.0.0 gecko-ipv6.snssdk.com
 0.0.0.0 gecko-lf.snssdk.com
 0.0.0.0 gecko-lf.snssdk.com.w.kunluncan.com
+0.0.0.0 gecko-lq.snssdk.com
 0.0.0.0 gecko-pangle-hl.snssdk.com
 0.0.0.0 gecko-pangle-lf.snssdk.com
 0.0.0.0 gecko-pangle-lq.snssdk.com
@@ -1511,6 +1514,7 @@
 0.0.0.0 gecko-va.snssdk.com
 0.0.0.0 gecko-va.tiktokv.com
 0.0.0.0 gecko-va.tiktokv.com.edgesuite.net
+0.0.0.0 gecko.snssdk.com
 0.0.0.0 gecko16-normal-c-useast1a.tiktokv.com
 0.0.0.0 gecko16-normal-c-useast1a.tiktokv.com.edgesuite.net
 0.0.0.0 gecko16-normal-c-useast2a.tiktokv.com
@@ -1648,6 +1652,7 @@
 0.0.0.0 ic-hl.snssdk.com
 0.0.0.0 ic-hl.snssdk.com.w.kunluncan.com
 0.0.0.0 ic-lq.snssdk.com
+0.0.0.0 ic.snssdk.com
 0.0.0.0 ic.snssdk.com.w.kunluncan.com
 0.0.0.0 ichannel-tb.isnssdk.com
 0.0.0.0 ichannel-tb.sgsnssdk.com
@@ -2042,6 +2047,8 @@
 0.0.0.0 log-cold.snssdk.com
 0.0.0.0 log-hl-ipv6.snssdk.com
 0.0.0.0 log-hl.snssdk.com.w.kunluncan.com
+0.0.0.0 log-lf.snssdk.com
+0.0.0.0 log-lq.snssdk.com
 0.0.0.0 log-sg.toutiao50.com
 0.0.0.0 log-va.tiktokv.com.edgekey.net
 0.0.0.0 log.snssdk.com.bytedns.net
@@ -2183,6 +2190,7 @@
 0.0.0.0 mr-lf.snssdk.com
 0.0.0.0 mr-lq.snssdk.com
 0.0.0.0 mr.snssdk.com
+0.0.0.0 mssdk.snssdk.com
 0.0.0.0 mssdk16-normal-useast1a.tiktokv.com
 0.0.0.0 mssdk16-platform-useast5.us.tiktokv.com
 0.0.0.0 mssdk19-normal-useast1a.tiktokv.com
@@ -3676,6 +3684,7 @@
 0.0.0.0 tos16-alisg2lf-up.byteoversea.com
 0.0.0.0 tos16-alisg2lf-up.byteoversea.com.edgekey.net
 0.0.0.0 tosv.byted.org
+0.0.0.0 toutiao-frontier.snssdk.com
 0.0.0.0 toutiao-lb.b.bytedns.net
 0.0.0.0 toutiao.com
 0.0.0.0 toutiao.com.bytedns.net
@@ -4146,6 +4155,7 @@
 0.0.0.0 vc-postal.snssdk.com
 0.0.0.0 vc-pservice.snssdk.com
 0.0.0.0 vc-tantan.snssdk.com
+0.0.0.0 vcl-brain.snssdk.com
 0.0.0.0 vcs-sg.byteoversea.com
 0.0.0.0 vcs-sg.byteoversea.com.edgekey.net
 0.0.0.0 vcs-sg.tiktokv.com
