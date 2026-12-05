@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-04 03:59:48
+# WYGENEROWANO: 2026-12-05 11:38:15
 # KATEGORIA: social
-# RAZEM: 4521
+# RAZEM: 4522
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -2519,6 +2519,7 @@
 0.0.0.0 p3-test.bytecdn.cn
 0.0.0.0 p3-tt-ipv6.byteimg.com
 0.0.0.0 p3-tt.bytecdn.cn
+0.0.0.0 p3-tt.byteimg.com
 0.0.0.0 p3-ttpush.byteimg.com
 0.0.0.0 p3-tvynyd.byteimg.com
 0.0.0.0 p3-webcast-dycdn.byteimg.com
