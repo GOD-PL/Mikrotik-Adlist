@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-07 12:52:02
+# WYGENEROWANO: 2026-12-08 14:01:50
 # KATEGORIA: social
-# RAZEM: 4492
+# RAZEM: 4493
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1646,6 +1646,7 @@
 0.0.0.0 ic-hl.snssdk.com
 0.0.0.0 ic-hl.snssdk.com.w.kunluncan.com
 0.0.0.0 ic-lq.snssdk.com
+0.0.0.0 ic.snssdk.com
 0.0.0.0 ic.snssdk.com.w.kunluncan.com
 0.0.0.0 ichannel-tb.isnssdk.com
 0.0.0.0 ichannel-tb.sgsnssdk.com
