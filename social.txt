@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-08 14:01:50
+# WYGENEROWANO: 2026-12-09 16:05:27
 # KATEGORIA: social
-# RAZEM: 4493
+# RAZEM: 4494
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1646,7 +1646,6 @@
 0.0.0.0 ic-hl.snssdk.com
 0.0.0.0 ic-hl.snssdk.com.w.kunluncan.com
 0.0.0.0 ic-lq.snssdk.com
-0.0.0.0 ic.snssdk.com
 0.0.0.0 ic.snssdk.com.w.kunluncan.com
 0.0.0.0 ichannel-tb.isnssdk.com
 0.0.0.0 ichannel-tb.sgsnssdk.com
@@ -2056,6 +2055,8 @@
 0.0.0.0 log2-useast2a.musical.ly.edgekey.net
 0.0.0.0 log2.musical.ly.edgesuite.net
 0.0.0.0 log3-ipv6.snssdk.com
+0.0.0.0 log3-normal-c-alisg.tiktokv.com
+0.0.0.0 log3-normal-c-useast1a.tiktokv.com
 0.0.0.0 log53-normal-c-alisg.tiktokv.com
 0.0.0.0 log9-normal-c-alisg.tiktokv.com
 0.0.0.0 logger.instagram.com
