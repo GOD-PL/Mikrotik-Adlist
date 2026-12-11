@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-10 17:51:36
+# WYGENEROWANO: 2026-12-11 19:08:37
 # KATEGORIA: tracking-and-telemetry
-# RAZEM: 78347
+# RAZEM: 78312
 
 0.0.0.0 000.bar
 0.0.0.0 000a.de
@@ -46,7 +46,6 @@
 0.0.0.0 1.chcx.cn
 0.0.0.0 1.cpanel.net
 0.0.0.0 1.dr-n.pl
-0.0.0.0 1.hysou.com
 0.0.0.0 1.letvlive.com
 0.0.0.0 1.nanrenwo.net
 0.0.0.0 1.snzfj.net
@@ -439,7 +438,6 @@
 0.0.0.0 2960886925.pergolux.co.uk
 0.0.0.0 2968234218.thebettercat.com
 0.0.0.0 29999y.com
-0.0.0.0 2a.com.cn
 0.0.0.0 2aaecd273d.3c7eb0d101.com
 0.0.0.0 2aed6ghjsb4436qtebuqk3gfzq0xeauy.lambda-url.us-east-1.on.aws
 0.0.0.0 2all.de
@@ -794,7 +792,6 @@
 0.0.0.0 66analytics.com
 0.0.0.0 66ghz.com
 0.0.0.0 66infra-strat.com
-0.0.0.0 66wen.com
 0.0.0.0 675646983570972.mateti.net
 0.0.0.0 676661472.leafnutrition.de
 0.0.0.0 67777.tv
@@ -827,6 +824,7 @@
 0.0.0.0 717531120.fugazzifragrances.com
 0.0.0.0 718847883744648.mateti.net
 0.0.0.0 724sports.com
+0.0.0.0 72756d.telemetry.dracoon.eu
 0.0.0.0 730059294506327.wt-eu02.net
 0.0.0.0 734235127041830.wt-eu02.net
 0.0.0.0 73dkt-vwrqs.xyz
@@ -1103,7 +1101,6 @@
 0.0.0.0 a.30289862d615e10b8e2a1241390f2c7aef295aaf18348c8396be91f9.com
 0.0.0.0 a.3a59065d19ad27b9e6645f73e0c6edf9bb3859f4641da2c4f9396f4f.com
 0.0.0.0 a.4am.ch
-0.0.0.0 a.53yao.com
 0.0.0.0 a.5mininvesting.com
 0.0.0.0 a.77shw.com
 0.0.0.0 a.8806daeca4718ab0ce5a415659a5659fcb22c9fac2a7ed431ade8b9f.com
@@ -1521,7 +1518,6 @@
 0.0.0.0 abalorios01.wt-eu02.net
 0.0.0.0 abamawristed.shop
 0.0.0.0 abanalytics.jp
-0.0.0.0 abandonedfood.pro
 0.0.0.0 abbep7trk.com
 0.0.0.0 abc-tax.jp
 0.0.0.0 abc.arobyscollection.com
@@ -1614,7 +1610,6 @@
 0.0.0.0 accesstocapital.com
 0.0.0.0 accessupfluence.com
 0.0.0.0 accionistasiberdrola.es
-0.0.0.0 acclaimed-log.pro
 0.0.0.0 acclaimip.com
 0.0.0.0 acclipse.com
 0.0.0.0 acconsento.click
@@ -1981,7 +1976,6 @@
 0.0.0.0 ads.cyberctm.com
 0.0.0.0 ads.dahlmessenger.com
 0.0.0.0 ads.dcastillayleon.es
-0.0.0.0 ads.dvworld.com.tw
 0.0.0.0 ads.epomtestsite.com
 0.0.0.0 ads.fnghub.com
 0.0.0.0 ads.fs.lsapp.tech
@@ -2012,6 +2006,7 @@
 0.0.0.0 ads26.routingsrvr.com
 0.0.0.0 ads4.northamericatalk.com
 0.0.0.0 ads8.accountinsight.cloud
+0.0.0.0 ads92.radioonlinehd.com
 0.0.0.0 adsafemedia.com
 0.0.0.0 adsapp.dahlmessenger.com
 0.0.0.0 adsapp.telega.info
@@ -2024,6 +2019,7 @@
 0.0.0.0 adserve.incrementxserv.com
 0.0.0.0 adserver.bikebd.com
 0.0.0.0 adserver.eurobaustoff.de
+0.0.0.0 adserver.galeriasavaria.hu
 0.0.0.0 adserver.mgsex.com
 0.0.0.0 adserver.middlestart.com
 0.0.0.0 adserver.mtrust.cn
@@ -2032,6 +2028,7 @@
 0.0.0.0 adservinganalytics.com
 0.0.0.0 adsimages.nyfa.org
 0.0.0.0 adsimg.vevor.com.house.waibel.zone
+0.0.0.0 adsimg2021.s3.us-west-2.amazonaws.com
 0.0.0.0 adsin.zhangyoubao.com
 0.0.0.0 adsloading.com
 0.0.0.0 adslythics.com
@@ -3041,7 +3038,6 @@
 0.0.0.0 analytics-f1-venues.yinzcam.com
 0.0.0.0 analytics-henrique.top
 0.0.0.0 analytics-int.giswi.com
-0.0.0.0 analytics-integrations-flan-prd.glb.fgns.info
 0.0.0.0 analytics-ip.square-enix-games.com
 0.0.0.0 analytics-iq.com
 0.0.0.0 analytics-janai.muj-antikvariat.cz
@@ -4417,7 +4413,6 @@
 0.0.0.0 analytics.bvtec.net
 0.0.0.0 analytics.bwata.com
 0.0.0.0 analytics.bwitek.dev
-0.0.0.0 analytics.bybanking.com
 0.0.0.0 analytics.bydw.be
 0.0.0.0 analytics.bymazzeo.com
 0.0.0.0 analytics.bynet.host
@@ -4790,7 +4785,6 @@
 0.0.0.0 analytics.codecove.at
 0.0.0.0 analytics.codecycler.com
 0.0.0.0 analytics.coded-aesthetics.com
-0.0.0.0 analytics.codedeploy.space
 0.0.0.0 analytics.codedesign.app
 0.0.0.0 analytics.codeero.com
 0.0.0.0 analytics.codefreeze.software
@@ -5151,7 +5145,6 @@
 0.0.0.0 analytics.davidamunga.com
 0.0.0.0 analytics.daviddh.dev
 0.0.0.0 analytics.davidefortugno.com
-0.0.0.0 analytics.davidjablonski.at
 0.0.0.0 analytics.davidpeake.com.au
 0.0.0.0 analytics.day4.live
 0.0.0.0 analytics.dbdigi.com
@@ -6025,7 +6018,6 @@
 0.0.0.0 analytics.file.org.br
 0.0.0.0 analytics.fileflow.nl
 0.0.0.0 analytics.filesforest.com
-0.0.0.0 analytics.filtr.at
 0.0.0.0 analytics.finance-information.net
 0.0.0.0 analytics.financialsymmetry.com
 0.0.0.0 analytics.finanzkasse.at
@@ -7276,6 +7268,7 @@
 0.0.0.0 analytics.ivymayhem.io
 0.0.0.0 analytics.ixconsult.ch
 0.0.0.0 analytics.izihun.com
+0.0.0.0 analytics.izzi1m3i.bybanking.com
 0.0.0.0 analytics.j36digital.cloud
 0.0.0.0 analytics.jacampus.org
 0.0.0.0 analytics.jackbailey.dev
@@ -10761,7 +10754,6 @@
 0.0.0.0 analytics.slpm.de
 0.0.0.0 analytics.slsr.org
 0.0.0.0 analytics.smaislammalang.sch.id
-0.0.0.0 analytics.smark.net
 0.0.0.0 analytics.smarketingcloud.com
 0.0.0.0 analytics.smartcaredashboard.com
 0.0.0.0 analytics.smartcitynetworks.com
@@ -12335,7 +12327,6 @@
 0.0.0.0 analytics.wo-ag.eu
 0.0.0.0 analytics.wodydeszczowe.pl
 0.0.0.0 analytics.woefkesranch.be
-0.0.0.0 analytics.wogi.biz
 0.0.0.0 analytics.wohnung-jetzt.de
 0.0.0.0 analytics.wohnzimmer-ge.de
 0.0.0.0 analytics.wolfacoustics.com
@@ -12606,10 +12597,12 @@
 0.0.0.0 analytics01.creapiz.net
 0.0.0.0 analytics01.sysconfig.net
 0.0.0.0 analytics1.apps.5mts.com
+0.0.0.0 analytics1.izzi1m3i.bybanking.com
 0.0.0.0 analytics1.teachercreated.com
 0.0.0.0 analytics1.wehostmacs.com
 0.0.0.0 analytics10.com
 0.0.0.0 analytics2.audiencepsynch.com
+0.0.0.0 analytics2.bybanking.com
 0.0.0.0 analytics2.cajuclc.com
 0.0.0.0 analytics2.databird.app
 0.0.0.0 analytics2.dispatch.co.kr
@@ -13296,7 +13289,6 @@
 0.0.0.0 aquaticanswer.com
 0.0.0.0 aquaticpros.connectedcommunity.org
 0.0.0.0 aquaticsportshop.com
-0.0.0.0 aquawin-fr.fr
 0.0.0.0 aqueousdt.com
 0.0.0.0 aquicore.com
 0.0.0.0 ar.agencyrevolution.com
@@ -14180,7 +14172,6 @@
 0.0.0.0 besucheranalyse.biz
 0.0.0.0 bet-52.com
 0.0.0.0 bet-at-home.de
-0.0.0.0 bet-on-red-casino.fr
 0.0.0.0 bet.co.za
 0.0.0.0 bet.hkjc.com
 0.0.0.0 bet.pkr.com
@@ -14767,12 +14758,12 @@
 0.0.0.0 blume02.wt-eu02.net
 0.0.0.0 blumen365.at
 0.0.0.0 bluodpa-a.online
-0.0.0.0 blushingexpert.pro
 0.0.0.0 blwbll.com
 0.0.0.0 bm.paypal.com
 0.0.0.0 bm.redbull.com
 0.0.0.0 bmailer.link
 0.0.0.0 bmailer.net
+0.0.0.0 bmccfortress.com
 0.0.0.0 bmiresearch.com
 0.0.0.0 bml.co
 0.0.0.0 bml1.co
@@ -14945,7 +14936,6 @@
 0.0.0.0 bravica.news
 0.0.0.0 bravo188.com
 0.0.0.0 bravuramail.com
-0.0.0.0 breakablepermission.pro
 0.0.0.0 breakerror.com
 0.0.0.0 breakshirts.com
 0.0.0.0 brennholz-land.com
@@ -15013,7 +15003,6 @@
 0.0.0.0 btg.mtvnservices.com
 0.0.0.0 btrackf2.com
 0.0.0.0 bttt99.kkcaicai.com
-0.0.0.0 btunnel.in
 0.0.0.0 btv8z9ds.com
 0.0.0.0 btxliveprice.kceyazilim.com
 0.0.0.0 bubblebedroom.com
@@ -15405,7 +15394,6 @@
 0.0.0.0 caseking01.wt-eu02.net
 0.0.0.0 caseonit.com
 0.0.0.0 cashappmonks.com
-0.0.0.0 cashedcasino-fr.fr
 0.0.0.0 cashfluentchampionsnwl.com
 0.0.0.0 cashiopeia.com
 0.0.0.0 cashmio.com
@@ -15423,9 +15411,7 @@
 0.0.0.0 casinoandfriends.com
 0.0.0.0 casinobg.info
 0.0.0.0 casinocalzone.com
-0.0.0.0 casinocresus-fr.fr
 0.0.0.0 casinocruise.com
-0.0.0.0 casinodrive-fr.fr
 0.0.0.0 casinoeuro.com
 0.0.0.0 casinogods.com
 0.0.0.0 casinoheroes.com
@@ -15439,10 +15425,8 @@
 0.0.0.0 casinoportugal.pt
 0.0.0.0 casinorobots.com
 0.0.0.0 casinostugan.com
-0.0.0.0 casinotogether-fr.fr
 0.0.0.0 casinotown.se
 0.0.0.0 casinowinner.com
-0.0.0.0 casinowinunique.fr
 0.0.0.0 caskcabinetsnow.com
 0.0.0.0 caspida.com
 0.0.0.0 cassie.tidyware.co.uk
@@ -16256,7 +16240,6 @@
 0.0.0.0 cloudtheory.ai
 0.0.0.0 cloudtrust.rocks
 0.0.0.0 cloudvox.com
-0.0.0.0 cloudy-inevitable.pro
 0.0.0.0 clovercabbage.com
 0.0.0.0 clqtrk.com
 0.0.0.0 clrkk8trk.com
@@ -16830,7 +16813,6 @@
 0.0.0.0 collectivenow-email.com
 0.0.0.0 collector-a.px-client.net
 0.0.0.0 collector-px0iiey9lm.pxchk.net
-0.0.0.0 collector-px12xk43jk.pxchk.net
 0.0.0.0 collector-px1dk3430l.px-cloud.net
 0.0.0.0 collector-px2lve3z86.px-cdn.net
 0.0.0.0 collector-px2lve3z86.px-cloud.net
@@ -16840,15 +16822,15 @@
 0.0.0.0 collector-px6dbjk6yh.px-cloud.net
 0.0.0.0 collector-px6s0wc5c7.px-cdn.net
 0.0.0.0 collector-px6s0wc5c7.pxchk.net
+0.0.0.0 collector-px7h4mooht.px-cdn.net
+0.0.0.0 collector-px7h4mooht.px-cloud.net
 0.0.0.0 collector-px7h4mooht.pxchk.net
 0.0.0.0 collector-px7mlzwdec.px-cloud.net
 0.0.0.0 collector-px87wpo5ak.px-cdn.net
-0.0.0.0 collector-px87wpo5ak.px-client.net
 0.0.0.0 collector-px9byhr7ef.px-cloud.net
 0.0.0.0 collector-pxacitks9g.px-cdn.net
 0.0.0.0 collector-pxacitks9g.pxchk.net
 0.0.0.0 collector-pxalt4e7ps.px-cdn.net
-0.0.0.0 collector-pxalt4e7ps.px-cloud.net
 0.0.0.0 collector-pxalt4e7ps.pxchk.net
 0.0.0.0 collector-pxaotqiwnf.px-client.net
 0.0.0.0 collector-pxaotqiwnf.pxchk.net
@@ -18295,6 +18277,7 @@
 0.0.0.0 cpdsarw.com
 0.0.0.0 cplay.watch.aetnd.com
 0.0.0.0 cpmaf.com
+0.0.0.0 cpqpm8trk.com
 0.0.0.0 cpro.fangtoo.com
 0.0.0.0 cps.360buy.com
 0.0.0.0 cps.yaoqing.com
@@ -18306,6 +18289,7 @@
 0.0.0.0 cpx-research.com
 0.0.0.0 cpxtri.com
 0.0.0.0 cqcounter.net
+0.0.0.0 cqhhct.com
 0.0.0.0 cr-net-032.top
 0.0.0.0 cr1ms0ncurv3.com
 0.0.0.0 cra.ca
@@ -18328,6 +18312,7 @@
 0.0.0.0 crash.siemens.com
 0.0.0.0 crashes.brightsignnetwork.com
 0.0.0.0 crashes.seriflabs.com
+0.0.0.0 crashes.warframe.com
 0.0.0.0 crashlogs.mobilegame.woniu.com
 0.0.0.0 crashreport.dolphin-browser.com
 0.0.0.0 crashreport.wolcengame.com
@@ -18489,7 +18474,6 @@
 0.0.0.0 csper.io
 0.0.0.0 csr31.net.anwalt.de
 0.0.0.0 css.xjsx.lol
-0.0.0.0 css6.docmorris.fr
 0.0.0.0 cssubmissions.apple.com
 0.0.0.0 csszp8trk.com
 0.0.0.0 cst.innogames.de
@@ -19709,7 +19693,6 @@
 0.0.0.0 dd.transilien.com
 0.0.0.0 dd.trustedparts.com
 0.0.0.0 dd.urbanoutfitters.com
-0.0.0.0 dd.vinted.lt
 0.0.0.0 dd.winnie.com
 0.0.0.0 dd.zocdoc.com
 0.0.0.0 dd0krel.com
@@ -22075,7 +22058,6 @@
 0.0.0.0 etipos.sk
 0.0.0.0 etl-xlmc-ssl.xunlei.com
 0.0.0.0 etm.evivanlanschot.nl
-0.0.0.0 eto.co.kr
 0.0.0.0 etopaz.az
 0.0.0.0 etorologsapi.etoro.com
 0.0.0.0 etoto.pl
@@ -22702,12 +22684,12 @@
 0.0.0.0 feedpress.com
 0.0.0.0 feelgood.cn
 0.0.0.0 feih.com.cn
+0.0.0.0 feixin2.com
 0.0.0.0 feldluft.de
 0.0.0.0 felixschllergroup01.wt-eu02.net
 0.0.0.0 fell-freund.at
 0.0.0.0 fem.femara.com
 0.0.0.0 fen.dkdlsj.com
-0.0.0.0 fenbo.cn
 0.0.0.0 feng-gui.com
 0.0.0.0 fengkongcloud.com
 0.0.0.0 fera.review
@@ -23319,7 +23301,6 @@
 0.0.0.0 fullres.com
 0.0.0.0 fullres.net
 0.0.0.0 fullsora.de
-0.0.0.0 fullview.pl
 0.0.0.0 fumekart.com
 0.0.0.0 fun-bet.com
 0.0.0.0 fun-dangki.com
@@ -23603,7 +23584,6 @@
 0.0.0.0 gbc1.jp2.as.criteo.com
 0.0.0.0 gbc2.jp2.as.criteo.com
 0.0.0.0 gbc3.jp2.as.criteo.com
-0.0.0.0 gbc4.jp2.as.criteo.com
 0.0.0.0 gbc5.jp2.as.criteo.com
 0.0.0.0 gbc6.jp2.as.criteo.com
 0.0.0.0 gbc7.jp2.as.criteo.com
@@ -24007,7 +23987,6 @@
 0.0.0.0 gi4wro8btrk.com
 0.0.0.0 gi8.us
 0.0.0.0 giaimanhacai.com
-0.0.0.0 giddyreport.com
 0.0.0.0 gif.barclaycardus.com
 0.0.0.0 giftspeach.com
 0.0.0.0 gilametrics.ir
@@ -25021,7 +25000,6 @@
 0.0.0.0 gurgle.theblackfriday.com
 0.0.0.0 gurgle.whattoexpect.com
 0.0.0.0 gurgle.ziffdavis.com
-0.0.0.0 gurun.cc
 0.0.0.0 gute.autoversicherung.de
 0.0.0.0 guts.com
 0.0.0.0 gutshot.com
@@ -25048,7 +25026,6 @@
 0.0.0.0 gzm7trk.com
 0.0.0.0 gzmdefv8trk.com
 0.0.0.0 gzpskr.no1lounges.com
-0.0.0.0 gzzuwo.com
 0.0.0.0 h.alisonsnotebook.com
 0.0.0.0 h.apelectric.com
 0.0.0.0 h.boosttonbiz.fr
@@ -25535,7 +25512,6 @@
 0.0.0.0 horizon-next.com
 0.0.0.0 hornbach01.wt-eu02.net
 0.0.0.0 hornet.thunderbite.com
-0.0.0.0 horno-rafelet.es
 0.0.0.0 horse.cubitcreative.com
 0.0.0.0 hospicedynamix.com
 0.0.0.0 host-tracker.com
@@ -25682,7 +25658,6 @@
 0.0.0.0 hwcdkmzh.shop
 0.0.0.0 hwhu8trk.com
 0.0.0.0 hwmnylcks.com
-0.0.0.0 hwmwin.com
 0.0.0.0 hws.ru
 0.0.0.0 hxdhstrk.com
 0.0.0.0 hxspc.com
@@ -27488,7 +27463,6 @@
 0.0.0.0 js.sanwen.net
 0.0.0.0 js.soduso.cc
 0.0.0.0 js.soonyou123.com
-0.0.0.0 js.static.tebaidu.cn
 0.0.0.0 js.um0592.com
 0.0.0.0 js.usemessages.com
 0.0.0.0 js.xuexila.com
@@ -27534,7 +27508,6 @@
 0.0.0.0 jumpdatadriven.com
 0.0.0.0 jumpshot.com
 0.0.0.0 jumptvs.com
-0.0.0.0 jumpy-tone.pro
 0.0.0.0 jun88.buzz
 0.0.0.0 jun88.tv
 0.0.0.0 jun88bet.xyz
@@ -27940,7 +27913,6 @@
 0.0.0.0 km1888866b.com
 0.0.0.0 km238b.com
 0.0.0.0 km938b.com
-0.0.0.0 kma1.biz
 0.0.0.0 kmcf8jd.com
 0.0.0.0 kmct.edu.in
 0.0.0.0 kmr.service.kugou.com
@@ -28340,7 +28312,6 @@
 0.0.0.0 legapiwik.de
 0.0.0.0 legendarydata.com
 0.0.0.0 legendsportsbook.com
-0.0.0.0 legianocasino-fr.fr
 0.0.0.0 legisway.com
 0.0.0.0 legolas.bet
 0.0.0.0 lehmannmode.de
@@ -28434,7 +28405,6 @@
 0.0.0.0 lifestyletrading.co.za
 0.0.0.0 liga365.com
 0.0.0.0 ligerking.com
-0.0.0.0 light-meaning.pro
 0.0.0.0 lightbet.com
 0.0.0.0 lightboxapi.azurewebsites.net
 0.0.0.0 lightboxcdn.com
@@ -28582,7 +28552,6 @@
 0.0.0.0 linktrackr.com
 0.0.0.0 linkvaobong88w88.com
 0.0.0.0 linkwarden-meta.xyz
-0.0.0.0 linkz.it
 0.0.0.0 linode7.sigasi.com
 0.0.0.0 linpa.xyz
 0.0.0.0 liona.shop
@@ -28607,7 +28576,6 @@
 0.0.0.0 littlebee.site
 0.0.0.0 littlebigbingo.com
 0.0.0.0 littlebuddy.apple.com
-0.0.0.0 littlerelease.pro
 0.0.0.0 lityx.com
 0.0.0.0 liulianshg5381.cc
 0.0.0.0 liuliguo.com
@@ -31642,6 +31610,7 @@
 0.0.0.0 log.modapkdescargar.com
 0.0.0.0 log.modzdownload.com
 0.0.0.0 log.mogu.com
+0.0.0.0 log.movie200.com
 0.0.0.0 log.music4ever.me
 0.0.0.0 log.mvpplant.com
 0.0.0.0 log.natursteine-rath.at
@@ -31667,6 +31636,7 @@
 0.0.0.0 log.photorecoverytools.com
 0.0.0.0 log.piquetur.com.br
 0.0.0.0 log.plantsvszombiesmod.com
+0.0.0.0 log.play41.com
 0.0.0.0 log.popupglobal.ai
 0.0.0.0 log.presscity.com
 0.0.0.0 log.publicdataroute.cc
@@ -32416,7 +32386,6 @@
 0.0.0.0 m.pcaoo.com
 0.0.0.0 m.pcuna.com
 0.0.0.0 m.phonthing.com
-0.0.0.0 m.pieaa.com
 0.0.0.0 m.pkbrxja.cn
 0.0.0.0 m.pomkl.com
 0.0.0.0 m.ppaie.com
@@ -32658,6 +32627,7 @@
 0.0.0.0 magic.expresscopyenews.com
 0.0.0.0 magic.rechner.app
 0.0.0.0 magicbet.com
+0.0.0.0 magicwindow.cn
 0.0.0.0 magiczenith.com
 0.0.0.0 magnite.shop
 0.0.0.0 magnum4d.my
@@ -33546,7 +33516,6 @@
 0.0.0.0 manclub1.com
 0.0.0.0 mandaportal.com
 0.0.0.0 mandelbrotdesigngroup.com
-0.0.0.0 mangacasino-fr.fr
 0.0.0.0 mango-desert-09ebb4010.4.azurestaticapps.net
 0.0.0.0 mango-web-metrics.digitalproserver.com
 0.0.0.0 mango.dignicy.com
@@ -34127,6 +34096,7 @@
 0.0.0.0 matomo.baukultur-bw.de
 0.0.0.0 matomo.baukultur.nrw
 0.0.0.0 matomo.baumschlagerhutter.com
+0.0.0.0 matomo.baushop-express.com
 0.0.0.0 matomo.bauvereinag.de
 0.0.0.0 matomo.bav-onlineschulung.de
 0.0.0.0 matomo.baxat.com
@@ -34461,6 +34431,7 @@
 0.0.0.0 matomo.dasschloss.de
 0.0.0.0 matomo.data4life.care
 0.0.0.0 matomo.datacruit.com
+0.0.0.0 matomo.datan.fr
 0.0.0.0 matomo.dataplatform.nl
 0.0.0.0 matomo.daten.cool
 0.0.0.0 matomo.datenbude.eu
@@ -34529,7 +34500,6 @@
 0.0.0.0 matomo.die-datenschuetzerin.ch
 0.0.0.0 matomo.dieburgerzauberei.at
 0.0.0.0 matomo.diedesigner.net
-0.0.0.0 matomo.diemarketingnerds.com
 0.0.0.0 matomo.digago.app
 0.0.0.0 matomo.digifinland.dev
 0.0.0.0 matomo.diginventa.it
@@ -34974,7 +34944,6 @@
 0.0.0.0 matomo.helsinki.tools
 0.0.0.0 matomo.hemhosting.se
 0.0.0.0 matomo.hendt.de
-0.0.0.0 matomo.herbolzheim-karte.de
 0.0.0.0 matomo.hermann-oberwesel.de
 0.0.0.0 matomo.herts.ac.uk
 0.0.0.0 matomo.herz-bube.com
@@ -35570,7 +35539,6 @@
 0.0.0.0 matomo.netaris.fr
 0.0.0.0 matomo.netconnections.de
 0.0.0.0 matomo.netcraft.cloud
-0.0.0.0 matomo.netdev.ws
 0.0.0.0 matomo.netdoktor.at
 0.0.0.0 matomo.netgen.host
 0.0.0.0 matomo.netinsiders.de
@@ -35710,6 +35678,7 @@
 0.0.0.0 matomo.p632154.webspaceconfig.de
 0.0.0.0 matomo.padushka.ru
 0.0.0.0 matomo.pakerprod.bzh
+0.0.0.0 matomo.palast-orchester.de
 0.0.0.0 matomo.paleo.fr
 0.0.0.0 matomo.palolucionetworks.com
 0.0.0.0 matomo.pameo.de
@@ -36501,7 +36470,6 @@
 0.0.0.0 matomo.wattsche.de
 0.0.0.0 matomo.wavenet.be
 0.0.0.0 matomo.wazong.de
-0.0.0.0 matomo.wbm.de
 0.0.0.0 matomo.wcb.ab.ca
 0.0.0.0 matomo.wd3.fun
 0.0.0.0 matomo.we-correct.com
@@ -36911,6 +36879,7 @@
 0.0.0.0 mediachase.com
 0.0.0.0 mediacorner.stnet.ch
 0.0.0.0 mediacorp.hb-api.omtrdc.net
+0.0.0.0 mediacorp.hb.omtrdc.net
 0.0.0.0 mediacreeper.com
 0.0.0.0 mediaedge-info.com
 0.0.0.0 mediahawk.co.uk
@@ -37135,13 +37104,13 @@
 0.0.0.0 metrics.brillen.jp
 0.0.0.0 metrics.brugmanmuziek.nl
 0.0.0.0 metrics.buongiorno-lavazza.com
+0.0.0.0 metrics.bybanking.com
 0.0.0.0 metrics.bydauto.nl
 0.0.0.0 metrics.bygghemma.se
 0.0.0.0 metrics.byggshop.se
 0.0.0.0 metrics.bykay.com
 0.0.0.0 metrics.cambly.com
 0.0.0.0 metrics.canvascompany.nl
-0.0.0.0 metrics.canvasworld.com
 0.0.0.0 metrics.capelstore.fr
 0.0.0.0 metrics.cardloan.review
 0.0.0.0 metrics.cartoonnetworkla.com
@@ -37240,6 +37209,7 @@
 0.0.0.0 metrics.ionos.cloud
 0.0.0.0 metrics.iskra.world
 0.0.0.0 metrics.isravision.com
+0.0.0.0 metrics.izzi1m3i.bybanking.com
 0.0.0.0 metrics.jefmeijvis.com
 0.0.0.0 metrics.jluo.app
 0.0.0.0 metrics.joursheureux.fr
@@ -37471,6 +37441,8 @@
 0.0.0.0 metrics.zwierzolubny.pl
 0.0.0.0 metrics.zwyk-studio.com
 0.0.0.0 metrics01.rose.dental
+0.0.0.0 metrics1.bybanking.com
+0.0.0.0 metrics2.izzi1m3i.bybanking.com
 0.0.0.0 metrics6.skill-capped.com
 0.0.0.0 metricsapi.svc.tsiaws.com
 0.0.0.0 metricscat.com
@@ -42195,7 +42167,6 @@
 0.0.0.0 monrifitalia01.wt-eu02.net
 0.0.0.0 monshowroom.eulerian.net
 0.0.0.0 monsterinsights.com
-0.0.0.0 monsterwin-fr.fr
 0.0.0.0 montecarlocasino.com
 0.0.0.0 montecarloluxuryhotels.com.eulerian.net
 0.0.0.0 montecarlosbm-com.eulerian.net
@@ -44283,7 +44254,6 @@
 0.0.0.0 murgox.com
 0.0.0.0 murroliving.com.cn
 0.0.0.0 musicdeals.co
-0.0.0.0 mustycategory.pro
 0.0.0.0 musvc2.net
 0.0.0.0 musvc5.net
 0.0.0.0 muterange.com
@@ -44709,6 +44679,7 @@
 0.0.0.0 my11circle.com
 0.0.0.0 my1fc.m.b5200.net
 0.0.0.0 my1fimg.m.b5200.net
+0.0.0.0 my5058.com
 0.0.0.0 mya.cachem.fr
 0.0.0.0 myad.mitrade.com
 0.0.0.0 myadadapted.com
@@ -44826,7 +44797,6 @@
 0.0.0.0 mysnap.top
 0.0.0.0 mysportsbook.ag
 0.0.0.0 mystaffingpro.com
-0.0.0.0 mystakecasino-fr.fr
 0.0.0.0 mystatistic.innovatools.de
 0.0.0.0 mystats.pyver.com
 0.0.0.0 mystats.unilim.fr
@@ -45357,9 +45327,6 @@
 0.0.0.0 nightswatch.tolstoy.org
 0.0.0.0 nikebet.net
 0.0.0.0 nile.works
-0.0.0.0 nine-casinos-fr.fr
-0.0.0.0 ninecasinoenligne-fr.fr
-0.0.0.0 ninecasinos-fr.fr
 0.0.0.0 ninelife.at
 0.0.0.0 ninelife.de
 0.0.0.0 ninelinecyber.com
@@ -46481,8 +46448,6 @@
 0.0.0.0 observe.chitchat.gg
 0.0.0.0 observe.degreat.co.uk
 0.0.0.0 observeinc.com
-0.0.0.0 obviousmoney.pro
-0.0.0.0 obviousqueen.pro
 0.0.0.0 obviouswait.com
 0.0.0.0 ocdn.ad.xelements.cn
 0.0.0.0 oceanofapks.com
@@ -46665,6 +46630,7 @@
 0.0.0.0 onboarding.asicentral.com
 0.0.0.0 onboarding.preparedapp.com
 0.0.0.0 onboardstats.co.uk
+0.0.0.0 onbolnvzagab.in
 0.0.0.0 oncloudshoes.de
 0.0.0.0 onclusive.com
 0.0.0.0 onclusive.net
@@ -48712,6 +48678,7 @@
 0.0.0.0 openstat.ru
 0.0.0.0 openstats.net
 0.0.0.0 opentelemetry-collector.management-us-east-1.hiroad.systems
+0.0.0.0 opentelemetry.izzi1m3i.bybanking.com
 0.0.0.0 opentrack.org
 0.0.0.0 opentracker.email
 0.0.0.0 openwebanalytics.com
@@ -52414,7 +52381,6 @@
 0.0.0.0 piwik.phip1611.de
 0.0.0.0 piwik.phpco.de
 0.0.0.0 piwik.phrixos-it.de
-0.0.0.0 piwik.physik.uni-muenchen.de
 0.0.0.0 piwik.physioaktiv-jessen.de
 0.0.0.0 piwik.pialauck.de
 0.0.0.0 piwik.piaveplastik.it
@@ -53275,7 +53241,6 @@
 0.0.0.0 piwik.u707.jussieu.fr
 0.0.0.0 piwik.uat.roamsys.com
 0.0.0.0 piwik.uax12.net
-0.0.0.0 piwik.ub.uni-duesseldorf.de
 0.0.0.0 piwik.ubecon.de
 0.0.0.0 piwik.ubiklain.fr
 0.0.0.0 piwik.uchlierz.de
@@ -53791,7 +53756,6 @@
 0.0.0.0 pixel.mikehutjens.com
 0.0.0.0 pixel.mundoentrenamiento.com
 0.0.0.0 pixel.nationaldebtrelief.com
-0.0.0.0 pixel.ngtrack.relay.cool
 0.0.0.0 pixel.nikolassasso.com.br
 0.0.0.0 pixel.nonatocavalcante.com
 0.0.0.0 pixel.oimportador.com
@@ -54322,6 +54286,7 @@
 0.0.0.0 plausible.itpeters.com
 0.0.0.0 plausible.iudo.co
 0.0.0.0 plausible.ivanvolt.com
+0.0.0.0 plausible.izzi1m3i.bybanking.com
 0.0.0.0 plausible.j0.lol
 0.0.0.0 plausible.jacksn.dev
 0.0.0.0 plausible.jakubduda.com
@@ -54581,7 +54546,6 @@
 0.0.0.0 plausible.rupr.in
 0.0.0.0 plausible.ryanmccuaig.com
 0.0.0.0 plausible.s-z.se
-0.0.0.0 plausible.sabagrup.info
 0.0.0.0 plausible.sabzema.com
 0.0.0.0 plausible.samgrayson.me
 0.0.0.0 plausible.sampo.website
@@ -54996,6 +54960,7 @@
 0.0.0.0 postclickmarketing.com
 0.0.0.0 postcodeloterij.nl
 0.0.0.0 posthog.greeks.live
+0.0.0.0 posthog.izzi1m3i.bybanking.com
 0.0.0.0 posthog.queen.one
 0.0.0.0 postpilot.com
 0.0.0.0 postrank.com
@@ -55171,6 +55136,7 @@
 0.0.0.0 privacystats.com
 0.0.0.0 privacytools.com.br
 0.0.0.0 private.dmscookie.com
+0.0.0.0 privateadx.com
 0.0.0.0 privateanalytics.cz
 0.0.0.0 privateanalytix.com
 0.0.0.0 privftp.apple.com
@@ -55477,7 +55443,6 @@
 0.0.0.0 push.5z5zw.com
 0.0.0.0 push.app.autohome.com.cn
 0.0.0.0 push.delivery
-0.0.0.0 push.ictsd.org
 0.0.0.0 push.skysrt.com
 0.0.0.0 pushbox.info
 0.0.0.0 pushcfg.com
@@ -56179,7 +56144,6 @@
 0.0.0.0 relativeinsight.com
 0.0.0.0 relaxthepain.com
 0.0.0.0 relay-event.hailuoai.com
-0.0.0.0 relay-sentry-fp.line-apps.com
 0.0.0.0 relay.fbpigeon.com
 0.0.0.0 relay.humantic.ai
 0.0.0.0 relay.thndr.app
@@ -56586,7 +56550,6 @@
 0.0.0.0 rocketsource.com
 0.0.0.0 rockportmail.com
 0.0.0.0 rockthebarrio.app.rockthebarrio.es
-0.0.0.0 rocky-spin-casino.fr
 0.0.0.0 rodaleorders.com
 0.0.0.0 rodo.structum.pl
 0.0.0.0 roeck-performance.at
@@ -58041,6 +58004,7 @@
 0.0.0.0 sentry.applimeda.com
 0.0.0.0 sentry.av.ru
 0.0.0.0 sentry.aws.enova.com
+0.0.0.0 sentry.bafoeg.apps-int.nortal.com
 0.0.0.0 sentry.belbet.by
 0.0.0.0 sentry.belkacar.ru
 0.0.0.0 sentry.bhbapp.cn
@@ -58070,11 +58034,10 @@
 0.0.0.0 sentry.currenda.pl
 0.0.0.0 sentry.dantri.com.vn
 0.0.0.0 sentry.deemos.com
-0.0.0.0 sentry.dev.bnovo.ru
 0.0.0.0 sentry.dev.mobilitysuite.de
-0.0.0.0 sentry.devops.kci.rocks
 0.0.0.0 sentry.dfstats.fcio.net
 0.0.0.0 sentry.dgs.network
+0.0.0.0 sentry.domoai.app
 0.0.0.0 sentry.dracihnizdo.cz
 0.0.0.0 sentry.drdr.ir
 0.0.0.0 sentry.droidnet.de
@@ -58096,11 +58059,13 @@
 0.0.0.0 sentry.front.avgr.kz
 0.0.0.0 sentry.fsg.one
 0.0.0.0 sentry.furnishedfinder.com
+0.0.0.0 sentry.fx2.io
 0.0.0.0 sentry.gains.trade
 0.0.0.0 sentry.galaxy-immi.com
 0.0.0.0 sentry.gea.at
 0.0.0.0 sentry.getmalus.com
 0.0.0.0 sentry.giftery.dev
+0.0.0.0 sentry.goglasi.rs
 0.0.0.0 sentry.gtech.asia
 0.0.0.0 sentry.guangyapan.com
 0.0.0.0 sentry.hayneslab.dev
@@ -58129,10 +58094,12 @@
 0.0.0.0 sentry.kmf.kz
 0.0.0.0 sentry.kopservices.de
 0.0.0.0 sentry.kz2-front.avgr.kz
+0.0.0.0 sentry.lavita.io
 0.0.0.0 sentry.lei.wtf
 0.0.0.0 sentry.lgtm.metalradar.com
 0.0.0.0 sentry.linkedhelper.io
 0.0.0.0 sentry.loverfans.com
+0.0.0.0 sentry.maismei.com.br
 0.0.0.0 sentry.manmanbuy.com
 0.0.0.0 sentry.mementor.de
 0.0.0.0 sentry.messenger.cz
@@ -58179,7 +58146,10 @@
 0.0.0.0 sentry.selfapy.com
 0.0.0.0 sentry.sensorium.cloud
 0.0.0.0 sentry.setpartnerstv.ru
+0.0.0.0 sentry.sigmacem.xyz
+0.0.0.0 sentry.skezi.eu
 0.0.0.0 sentry.skinandme.com
+0.0.0.0 sentry.skyeng.tech
 0.0.0.0 sentry.smartive.pl
 0.0.0.0 sentry.smf.ai
 0.0.0.0 sentry.sr-staging-1.com
@@ -58190,9 +58160,7 @@
 0.0.0.0 sentry.swapwallet.app
 0.0.0.0 sentry.tanuki.ru
 0.0.0.0 sentry.tapenvy.us
-0.0.0.0 sentry.tensor.art
 0.0.0.0 sentry.timeweb.cloud
-0.0.0.0 sentry.timeweb.net
 0.0.0.0 sentry.tinyhumans.ai
 0.0.0.0 sentry.toko.pk
 0.0.0.0 sentry.tooling.myjobglasses.com
@@ -58206,7 +58174,6 @@
 0.0.0.0 sentry.venus.bayern
 0.0.0.0 sentry.volio.vn
 0.0.0.0 sentry.vyaparapp.in
-0.0.0.0 sentry.wabberserver.nl
 0.0.0.0 sentry.wallex.ir
 0.0.0.0 sentry.wati.io
 0.0.0.0 sentry.web.garenanow.com
@@ -58219,6 +58186,7 @@
 0.0.0.0 sentry.yep.com.tw
 0.0.0.0 sentry.yetell.net
 0.0.0.0 sentry.yo-digital.com
+0.0.0.0 sentry.zab.uni-bielefeld.de
 0.0.0.0 sentry.zmart-ivent.de
 0.0.0.0 sentry02.alfies.at
 0.0.0.0 sentry02.chax.at
@@ -58532,7 +58500,6 @@
 0.0.0.0 sftp.actonservice.com
 0.0.0.0 sftr2.external.xerox.com
 0.0.0.0 sfylytics.com
-0.0.0.0 sg-casino.fr
 0.0.0.0 sg-swift-46.top
 0.0.0.0 sg.bigmir.net
 0.0.0.0 sg.eulerian.com
@@ -59014,7 +58981,6 @@
 0.0.0.0 shr4kabrap.com
 0.0.0.0 shredlo.com
 0.0.0.0 shredzcrush.com
-0.0.0.0 shreecement.in
 0.0.0.0 shrimp.leccy.net
 0.0.0.0 shulex-voc.com
 0.0.0.0 shulex.com
@@ -59279,7 +59245,6 @@
 0.0.0.0 skygeo.com
 0.0.0.0 skygraduates.com
 0.0.0.0 skyhook.com
-0.0.0.0 skyjh.cn
 0.0.0.0 skyline-analytics.com
 0.0.0.0 skynet.slawa.io
 0.0.0.0 skypewebexperience.live.com
@@ -62064,7 +62029,6 @@
 0.0.0.0 souza.info
 0.0.0.0 sovuy1u2jk.com
 0.0.0.0 sozistat.soziserver.de
-0.0.0.0 sozwkk.com
 0.0.0.0 sp-cdn.aerokurier.de
 0.0.0.0 sp-cdn.auto-motor-und-sport.de
 0.0.0.0 sp-cdn.buffed.de
@@ -62520,7 +62484,6 @@
 0.0.0.0 ssl.trk.buzzee.fr
 0.0.0.0 ssl2.dottexpress.com
 0.0.0.0 ssl2.gdqifang.com
-0.0.0.0 ssl443.org
 0.0.0.0 sslm.teradatadmc.com
 0.0.0.0 ssltest.webtrekk.net
 0.0.0.0 ssltest.wt-eu02.net
@@ -62752,7 +62715,6 @@
 0.0.0.0 staging.pandemic-panda.com
 0.0.0.0 staging.zendrop.com
 0.0.0.0 stake.com
-0.0.0.0 stakecasino-fr.fr
 0.0.0.0 stakes.com
 0.0.0.0 standtiernetlink.com
 0.0.0.0 stangelinz.com
@@ -71804,6 +71766,7 @@
 0.0.0.0 techweirdo.in
 0.0.0.0 techwik.com
 0.0.0.0 tecnologiaprofesional.com
+0.0.0.0 ted-club.com
 0.0.0.0 ted.dailymail.co.uk.edgekey.net
 0.0.0.0 ted.metro.co.uk
 0.0.0.0 tedgenet.com
@@ -72441,7 +72404,6 @@
 0.0.0.0 topzo.top
 0.0.0.0 topzo.vip
 0.0.0.0 toranj-matomo.darkube.app
-0.0.0.0 torbacku.com
 0.0.0.0 torcai.com
 0.0.0.0 torch.business.com
 0.0.0.0 torimochi.line-apps.com
@@ -72468,6 +72430,7 @@
 0.0.0.0 totolotek.pl
 0.0.0.0 toucan.jeffbarg.com
 0.0.0.0 touchpointmetrics.com
+0.0.0.0 toufangzhe.cn
 0.0.0.0 tourstogo.us
 0.0.0.0 toutapp.com
 0.0.0.0 toutbox.fr
@@ -75048,6 +75011,7 @@
 0.0.0.0 union.duizhuang.com
 0.0.0.0 union178.com
 0.0.0.0 unionbet.com
+0.0.0.0 unionbig.com
 0.0.0.0 unionstatistics.com
 0.0.0.0 unique-stats.nl
 0.0.0.0 unique.flyingvgroup.com
@@ -75084,7 +75048,6 @@
 0.0.0.0 unleashedinformatics.com
 0.0.0.0 unlockupfluence.com
 0.0.0.0 unnati.xyz
-0.0.0.0 unpleasant-aspect.pro
 0.0.0.0 unpos.site
 0.0.0.0 unrealpain.com
 0.0.0.0 unrigscsc.com
@@ -75422,6 +75385,7 @@
 0.0.0.0 va88.com
 0.0.0.0 vadis.com
 0.0.0.0 vadr.io
+0.0.0.0 vaitoasaut.net
 0.0.0.0 vaizle.com
 0.0.0.0 vakmedianet.nl
 0.0.0.0 valdelec.fr
@@ -75660,6 +75624,7 @@
 0.0.0.0 villani.uxo.group
 0.0.0.0 vilow.de
 0.0.0.0 vilwex.com
+0.0.0.0 vimkujvusj.in
 0.0.0.0 vin68.com
 0.0.0.0 vin777.blog
 0.0.0.0 vin777.co
@@ -75679,7 +75644,6 @@
 0.0.0.0 vin88chinhhang.com
 0.0.0.0 vina88.net
 0.0.0.0 vincentchomier.fr
-0.0.0.0 vincispin-1.fr
 0.0.0.0 vinflag.com
 0.0.0.0 viniq.io
 0.0.0.0 vinnarum.com
@@ -76192,7 +76156,6 @@
 0.0.0.0 wavetshirt.com
 0.0.0.0 wawlabs.com
 0.0.0.0 waymailtracker.com
-0.0.0.0 wazambacasino-fr.fr
 0.0.0.0 wb22trk.com
 0.0.0.0 wb43trk.com
 0.0.0.0 wbinsights.com
@@ -76742,7 +76705,6 @@
 0.0.0.0 win102.com
 0.0.0.0 win29.com
 0.0.0.0 win365good.com
-0.0.0.0 win456.cc
 0.0.0.0 win79.app
 0.0.0.0 win79.com
 0.0.0.0 win79.eco
@@ -77402,6 +77364,7 @@
 0.0.0.0 www.solyball.com
 0.0.0.0 www.souid.com
 0.0.0.0 www.spiretime.com
+0.0.0.0 www.sportbagsshop.com
 0.0.0.0 www.sportsbettingdime.com
 0.0.0.0 www.sportsbook.ag
 0.0.0.0 www.sportsbookreview.com
@@ -77417,6 +77380,7 @@
 0.0.0.0 www.testdomain.pg.com
 0.0.0.0 www.thztv.net
 0.0.0.0 www.tjhhr.com
+0.0.0.0 www.toniesrabattde.com
 0.0.0.0 www.topcasino.com
 0.0.0.0 www.tryfroyaorganics.shop
 0.0.0.0 www.tujidao.com
@@ -78094,6 +78058,7 @@
 0.0.0.0 z.victorgamestudio.com
 0.0.0.0 z.victoriassecret.com
 0.0.0.0 z.woopic.com
+0.0.0.0 z0l7.com
 0.0.0.0 z1.bohuaqiche.com
 0.0.0.0 z1.xysmai.com
 0.0.0.0 z2.bohuaqiche.com

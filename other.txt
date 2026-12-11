@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-10 17:51:36
+# WYGENEROWANO: 2026-12-11 19:08:37
 # KATEGORIA: other
-# RAZEM: 41148
+# RAZEM: 41188
 
 0.0.0.0 0.ackzany.com
 0.0.0.0 0.blissfullyzebra.com
@@ -35,6 +35,7 @@
 0.0.0.0 1.duhquietly.com
 0.0.0.0 1.gadzooksrudely.com
 0.0.0.0 1.jump.shinyalto.pro
+0.0.0.0 1.ofsnetwork.com
 0.0.0.0 10-letter-words.com
 0.0.0.0 10.im.cz
 0.0.0.0 10.stg.noon.insteadempty.com
@@ -671,7 +672,6 @@
 0.0.0.0 ad.adition.de
 0.0.0.0 ad.admitad.com
 0.0.0.0 ad.adnet.biz
-0.0.0.0 ad.adnetwork.com.br
 0.0.0.0 ad.adnow.com
 0.0.0.0 ad.adresult.jp
 0.0.0.0 ad.adsmart.net
@@ -1678,6 +1678,7 @@
 0.0.0.0 advisionapp.yicha.jp
 0.0.0.0 advisionclick.yicha.jp
 0.0.0.0 advisionsort.yicha.jp
+0.0.0.0 advisionwebp.yicha.jp
 0.0.0.0 advs.adgorithms.com
 0.0.0.0 advshield.goforandroid.com
 0.0.0.0 advzilla.com
@@ -1794,6 +1795,7 @@
 0.0.0.0 alebilet.ogloszeniesze8965496.cfd
 0.0.0.0 alebilet.payu-zakupteraz.cfd
 0.0.0.0 alebilet.pi-577125.lat
+0.0.0.0 alebilet.pi-75721.click
 0.0.0.0 alebilet.pi-765178.lat
 0.0.0.0 alebilet.pl-56435634529744345.xyz
 0.0.0.0 alebilet.pl-oferta712205.sbs
@@ -1833,11 +1835,13 @@
 0.0.0.0 allegro.ogloszeniesze8965496.cfd
 0.0.0.0 allegro.payu-zakupteraz.cfd
 0.0.0.0 allegro.pi-577125.lat
+0.0.0.0 allegro.pi-75721.click
 0.0.0.0 allegro.pi-765178.lat
 0.0.0.0 allegro.pl-56435634529744345.xyz
 0.0.0.0 allegro.pl-oferta712205.sbs
 0.0.0.0 allegro.pl-oferta721182.sbs
 0.0.0.0 allegro.rezerwacja78104.pl
+0.0.0.0 allegro.uswis.sbs
 0.0.0.0 allegrolokalnie.4658937499.sbs
 0.0.0.0 allegrolokalnie.dk-fk72126gc.sbs
 0.0.0.0 allegrolokalnie.eofert345604.sbs
@@ -1849,6 +1853,7 @@
 0.0.0.0 allegrolokalnie.ogloszeniesze8965496.cfd
 0.0.0.0 allegrolokalnie.payu-zakupteraz.cfd
 0.0.0.0 allegrolokalnie.pi-577125.lat
+0.0.0.0 allegrolokalnie.pi-75721.click
 0.0.0.0 allegrolokalnie.pi-765178.lat
 0.0.0.0 allegrolokalnie.pl-56435634529744345.xyz
 0.0.0.0 allegrolokalnie.pl-564356345345645634345.xyz
@@ -1856,6 +1861,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta721182.sbs
 0.0.0.0 allegrolokalnie.rezerwacja78104.pl
 0.0.0.0 allegrolokalnie.sprawdz-oferte.shop
+0.0.0.0 allegrolokalnie.uswis.sbs
 0.0.0.0 allergan.112.2o7.net
 0.0.0.0 allergy.1.p2l.info
 0.0.0.0 allgetaways.us.intellitxt.com
@@ -2040,7 +2046,6 @@
 0.0.0.0 animalcum.net
 0.0.0.0 animauxdomestiques.numpet.com
 0.0.0.0 annotated802.site
-0.0.0.0 annuvfolkl.casa
 0.0.0.0 anolysis.privacy.cliqz.com
 0.0.0.0 anorak.uk.intellitxt.com
 0.0.0.0 anouslab.cmail20.com
@@ -2109,7 +2114,6 @@
 0.0.0.0 api.altamob.com
 0.0.0.0 api.areametrics.com
 0.0.0.0 api.ateam-ad.jp
-0.0.0.0 api.bee7.com
 0.0.0.0 api.behavioralengine.com
 0.0.0.0 api.bigmobileads.com
 0.0.0.0 api.cheatsheet.me
@@ -2142,7 +2146,6 @@
 0.0.0.0 api.nrelate.com
 0.0.0.0 api.omnilocal.ai
 0.0.0.0 api.omniture.com
-0.0.0.0 api.optnmnstr.com
 0.0.0.0 api.pdbarea.com
 0.0.0.0 api.proba.ai
 0.0.0.0 api.pushwoosh.com
@@ -2193,6 +2196,7 @@
 0.0.0.0 app.beanstalkdata.com
 0.0.0.0 app.datatrics.com
 0.0.0.0 app.mashero.com
+0.0.0.0 app.medfiies.com
 0.0.0.0 app.medyanetads.com
 0.0.0.0 app.meltwater.com
 0.0.0.0 app.ohchat.net
@@ -2285,7 +2289,9 @@
 0.0.0.0 as.ao.impact-ad.jp
 0.0.0.0 as.bi.impact-ad.jp
 0.0.0.0 as.cd.impact-ad.jp
+0.0.0.0 as.ch.impact-ad.jp
 0.0.0.0 as.chango.com
+0.0.0.0 as.cw.impact-ad.jp
 0.0.0.0 as.ebis.ne.jp
 0.0.0.0 as.featurelink.com
 0.0.0.0 as.gostats.com
@@ -2300,10 +2306,12 @@
 0.0.0.0 as.mv.impact-ad.jp
 0.0.0.0 as.oe.impact-ad.jp
 0.0.0.0 as.pmates.com
+0.0.0.0 as.se.impact-ad.jp
 0.0.0.0 as.sp.impact-ad.jp
 0.0.0.0 as.v7.cdn.onthe.io
 0.0.0.0 as.ve.impact-ad.jp
 0.0.0.0 as.vs4entertainment.com
+0.0.0.0 as.yl.impact-ad.jp
 0.0.0.0 as1image1.adshuffle.com
 0.0.0.0 as1image2.adshuffle.com
 0.0.0.0 asahibeer.112.2o7.net
@@ -2437,6 +2445,7 @@
 0.0.0.0 awstrack.me
 0.0.0.0 axdget-sync.nuggad.net
 0.0.0.0 aximsite.us.intellitxt.com
+0.0.0.0 axion.iad.appboy.com
 0.0.0.0 aymxv.com
 0.0.0.0 az.5.p2l.info
 0.0.0.0 azcentra.app.ur.gcion.com
@@ -2653,7 +2662,6 @@
 0.0.0.0 bc.5.p2l.info
 0.0.0.0 bcacinchpartnersproduction.112.2o7.net
 0.0.0.0 bcadealerproprod.112.2o7.net
-0.0.0.0 bd-nplb01.foresee.com
 0.0.0.0 bdaynotes.com
 0.0.0.0 bdb.oewabox.at
 0.0.0.0 bdc10654944f452cbeefa3a612d5a3b4.clo.footprintdns.com
@@ -2749,7 +2757,6 @@
 0.0.0.0 bidder.va1.vip.prod.criteo.com
 0.0.0.0 bidfnt-asia.adsmoloco.com
 0.0.0.0 bidswitch-eu.splicky.com
-0.0.0.0 biegovo.eu
 0.0.0.0 bigapple.contextuads.com
 0.0.0.0 bigbigforums.us.intellitxt.com
 0.0.0.0 bigfishgamesprodesntls.112.2o7.net
@@ -3222,7 +3229,6 @@
 0.0.0.0 carpet.pulse.inmobi.com
 0.0.0.0 cars-to-buy.com
 0.0.0.0 cars.ign.us.intellitxt.com
-0.0.0.0 cas.cluep.com
 0.0.0.0 cas.hk5.vip.prod.criteo.com
 0.0.0.0 casa24ore.com
 0.0.0.0 casaemily.it
@@ -3373,6 +3379,7 @@
 0.0.0.0 cdn.msdwnld.com
 0.0.0.0 cdn.myad.vn
 0.0.0.0 cdn.nanigans.com
+0.0.0.0 cdn.native.ai
 0.0.0.0 cdn.ndparking.com
 0.0.0.0 cdn.nearbyad.com
 0.0.0.0 cdn.neppa-ad.com
@@ -3455,6 +3462,7 @@
 0.0.0.0 cds.adecn.com
 0.0.0.0 cdxninteractive.blueadvertise.com
 0.0.0.0 cebue.magmafurnace.top
+0.0.0.0 ceg.g5e.com
 0.0.0.0 cekornapred.org
 0.0.0.0 celebitchy.us.intellitxt.com
 0.0.0.0 celebrex.1.p2l.info
@@ -3568,7 +3576,6 @@
 0.0.0.0 ck.jp.ap.valuecommerce.com
 0.0.0.0 cl-c.netseer.com
 0.0.0.0 claimcostcobenefits.com
-0.0.0.0 claironnegocaison.digital
 0.0.0.0 clck.lentainform.com
 0.0.0.0 clckcloud.com
 0.0.0.0 cle.kr
@@ -3755,6 +3762,7 @@
 0.0.0.0 code.adengage.com
 0.0.0.0 code.adtlgc.com
 0.0.0.0 code.d-agency.net
+0.0.0.0 code.hot-mob.com
 0.0.0.0 code.native-ad.net
 0.0.0.0 code.orange-jelly.net
 0.0.0.0 code.rtbsystem.com
@@ -4363,7 +4371,6 @@
 0.0.0.0 derekhail.us.intellitxt.com
 0.0.0.0 derstand.oewabox.at
 0.0.0.0 derstandard.nuggad.net
-0.0.0.0 desceslat.casa
 0.0.0.0 deseretnews.112.2o7.net
 0.0.0.0 desertdreamtour.com
 0.0.0.0 desfans.sportgroup.cl
@@ -4437,7 +4444,6 @@
 0.0.0.0 directads.mcafee.com
 0.0.0.0 directxex.com
 0.0.0.0 dirtytalk101com.skimlinks.com
-0.0.0.0 dirz04023-1.beer
 0.0.0.0 discord-app.net
 0.0.0.0 discountads.net
 0.0.0.0 discovercard.112.2o7.net
@@ -4487,7 +4493,12 @@
 0.0.0.0 dnes.numpet.com
 0.0.0.0 dnetshelter3.d.chango.com
 0.0.0.0 dni.agcdn.com
+0.0.0.0 dnlaxtr.eu.cc
 0.0.0.0 dnlpicx.eu.cc
+0.0.0.0 dnlvxtd.eu.cc
+0.0.0.0 dnlvxtf.eu.cc
+0.0.0.0 dnlvxts.eu.cc
+0.0.0.0 dnlvxtz.eu.cc
 0.0.0.0 dnps.us.intellitxt.com
 0.0.0.0 dns-analytics.com
 0.0.0.0 dns-upload.com
@@ -5090,6 +5101,7 @@
 0.0.0.0 events.anzuinfra.com
 0.0.0.0 events.boomtrain.com
 0.0.0.0 events.engageya.com
+0.0.0.0 events.foreseeresults.com
 0.0.0.0 events.kalooga.com
 0.0.0.0 events.kiosked.com
 0.0.0.0 events.kumulos.com
@@ -5330,7 +5342,6 @@
 0.0.0.0 find-your-profithere11.com
 0.0.0.0 findgoodfood.co
 0.0.0.0 fine-tv.net
-0.0.0.0 fininvestpopolare.info
 0.0.0.0 fioricet.1.p2l.info
 0.0.0.0 fioricet.3.p2l.info
 0.0.0.0 fioricet.4.p2l.info
@@ -5824,6 +5835,7 @@
 0.0.0.0 gserv.cneteu.net
 0.0.0.0 gsf-cf.softonic.com
 0.0.0.0 gsicpbs.112.2o7.net
+0.0.0.0 gsksale-eu.shop
 0.0.0.0 gsmarena.us.intellitxt.com
 0.0.0.0 gstscra.com
 0.0.0.0 gtb19.acecounter.com
@@ -5894,6 +5906,7 @@
 0.0.0.0 handbag.uk.intellitxt.com
 0.0.0.0 handbagcom.skimlinks.com
 0.0.0.0 handcraftedformat.com
+0.0.0.0 harborbrookstore.shop
 0.0.0.0 hardcoreware.us.intellitxt.com
 0.0.0.0 hardforum.us.intellitxt.com
 0.0.0.0 hardocp.us.intellitxt.com
@@ -6133,6 +6146,7 @@
 0.0.0.0 hyperion.adtech.us
 0.0.0.0 hyperlinktech.122.2o7.net
 0.0.0.0 hyundaicard.112.2o7.net
+0.0.0.0 hzvxclt.bond
 0.0.0.0 i-games.biz
 0.0.0.0 i-hacked.us.intellitxt.com
 0.0.0.0 i-sharecloud.com
@@ -6422,7 +6436,6 @@
 0.0.0.0 incestland.com
 0.0.0.0 incoming.bm23.com
 0.0.0.0 incuirfes.beauty
-0.0.0.0 indexmaxalt-lab.digital
 0.0.0.0 india-forums.us.intellitxt.com
 0.0.0.0 indigoquaycorner.shop
 0.0.0.0 indium.openx.net
@@ -6530,6 +6543,7 @@
 0.0.0.0 iq001.adtech.us
 0.0.0.0 irondel.swisshost.by
 0.0.0.0 ishinomakicatering.web.fc2.com
+0.0.0.0 islandquayshelf.shop
 0.0.0.0 ism2trk.com
 0.0.0.0 issges.oewabox.at
 0.0.0.0 iswwwup.com
@@ -6849,7 +6863,6 @@
 0.0.0.0 kcnnrj.cn
 0.0.0.0 kds.ero-advertising.com
 0.0.0.0 kdwontyraqdswlqm.ossrescue.com
-0.0.0.0 keenfundenworth.digital
 0.0.0.0 keepyoungphone.bid
 0.0.0.0 keisu02.eproof.com
 0.0.0.0 kelder.nl
@@ -6897,12 +6910,14 @@
 0.0.0.0 korporacjaradex-pl.azurewebsites.net
 0.0.0.0 koszykrd.wp.pl
 0.0.0.0 kourier-tpat.eks-prod-1c.vungle.com
+0.0.0.0 kplusd.far.ru
 0.0.0.0 kpns.ijinshan.com
 0.0.0.0 kpopstarz.us.intellitxt.com
 0.0.0.0 krakragames.com
 0.0.0.0 krater.iprom.net
 0.0.0.0 kreaffiliation.com
 0.0.0.0 kroger.sc.omtrdc.net
+0.0.0.0 krolfondstvo.co
 0.0.0.0 krone.nuggad.net
 0.0.0.0 krone.oewabox.at
 0.0.0.0 kronehit.oewabox.at
@@ -6981,6 +6996,7 @@
 0.0.0.0 lay.dubya.us
 0.0.0.0 layers.ero-advertising.com
 0.0.0.0 layoutfill.com
+0.0.0.0 lazydocker.com
 0.0.0.0 lb-adsdis.mng-ads.com
 0.0.0.0 lb-adsmob.mng-ads.com
 0.0.0.0 lb-rtb-europe.liftoff.io
@@ -7958,6 +7974,7 @@
 0.0.0.0 n4p.ua.redtram.com
 0.0.0.0 n5.nskfyl.com
 0.0.0.0 n6.nskfyl.com
+0.0.0.0 n6y2k8.lat
 0.0.0.0 n7.nskfyl.com
 0.0.0.0 na-ab28.marketo.com
 0.0.0.0 na-ab30.marketo.com
@@ -8392,12 +8409,12 @@
 0.0.0.0 officer.us.intellitxt.com
 0.0.0.0 offspringperform.net
 0.0.0.0 oggiinsintesi.numpet.com
-0.0.0.0 ogloszeniesze8965432.click
 0.0.0.0 oh.5.p2l.info
 0.0.0.0 ok.5.p2l.info
 0.0.0.0 ok.uk.intellitxt.com
 0.0.0.0 okmagazine.us.intellitxt.com
 0.0.0.0 oko.numpet.com
+0.0.0.0 ol1x-onl.h2yxfa.sbs
 0.0.0.0 old-glasses.net
 0.0.0.0 old.livejasmin.com
 0.0.0.0 oldgames.zp.ua
@@ -8413,6 +8430,7 @@
 0.0.0.0 olx.ogloszeniesze8965496.cfd
 0.0.0.0 olx.payu-zakupteraz.cfd
 0.0.0.0 olx.pi-577125.lat
+0.0.0.0 olx.pi-75721.click
 0.0.0.0 olx.pi-765178.lat
 0.0.0.0 olx.pl-56435634529744345.xyz
 0.0.0.0 olx.pl-564356345345645634345.xyz
@@ -8420,6 +8438,7 @@
 0.0.0.0 olx.pl-oferta721182.sbs
 0.0.0.0 olx.rezerwacja78104.pl
 0.0.0.0 olx.sprawdz-oferte.shop
+0.0.0.0 olx.uswis.sbs
 0.0.0.0 olympics.numpet.com
 0.0.0.0 olympics2024.numpet.com
 0.0.0.0 om.businessweek.com
@@ -8733,7 +8752,6 @@
 0.0.0.0 pebble-adhese.hbvl.be
 0.0.0.0 pei-ads.thesmokingjacket.com
 0.0.0.0 pelmorexmedia.122.2o7.net
-0.0.0.0 pemexinvierte.shop
 0.0.0.0 penix.nl
 0.0.0.0 penton.us.intellitxt.com
 0.0.0.0 perezhilton.us.intellitxt.com
@@ -8794,6 +8812,7 @@
 0.0.0.0 phg.hitbox.com
 0.0.0.0 philly.demdex.net
 0.0.0.0 phillymedia.112.2o7.net
+0.0.0.0 philosophicalatheism.com
 0.0.0.0 phoenixinvestigations.ca
 0.0.0.0 phone-calling-card.exnet.su
 0.0.0.0 phonearena.us.intellitxt.com
@@ -8825,7 +8844,6 @@
 0.0.0.0 phpmyadmin.js.ero-advertising.com
 0.0.0.0 physical309.site
 0.0.0.0 physorg.uk.intellitxt.com
-0.0.0.0 pi-577125.lat
 0.0.0.0 piano.io
 0.0.0.0 pic.casee.cn
 0.0.0.0 pickanewdeliverytime.com
@@ -8895,8 +8913,6 @@
 0.0.0.0 pkmkkjwknvf.com
 0.0.0.0 pkpojhc.com
 0.0.0.0 pl-engine.intextad.net
-0.0.0.0 pl-mobywatel.com
-0.0.0.0 pl-oferta721182.sbs
 0.0.0.0 pl.bbelements.com
 0.0.0.0 pl.betclic.com
 0.0.0.0 pl.search.etargetnet.com
@@ -8960,6 +8976,7 @@
 0.0.0.0 pntm.adbureau.net
 0.0.0.0 pocketlint.uk.intellitxt.com
 0.0.0.0 pocofh.com
+0.0.0.0 pocztaipolskaas.cfd
 0.0.0.0 pod.sexsearch.com
 0.0.0.0 podzemi.myotis.info
 0.0.0.0 pohs2oom.com
@@ -9173,6 +9190,7 @@
 0.0.0.0 proxy.optoutadvertising.com
 0.0.0.0 prstats.postrelease.com
 0.0.0.0 prt.stsdk.vivoglobal.com
+0.0.0.0 przzslk.online
 0.0.0.0 ps.innity.com
 0.0.0.0 ps.interpolls.com
 0.0.0.0 ps2.ign.us.intellitxt.com
@@ -9298,6 +9316,7 @@
 0.0.0.0 r1.ritikajoshi.com
 0.0.0.0 r1.romeflirt.com
 0.0.0.0 r1.zedo.com
+0.0.0.0 r1h7q5.lat
 0.0.0.0 r2.adwo.com
 0.0.0.0 r2.ritikajoshi.com
 0.0.0.0 r2.romeflirt.com
@@ -9442,7 +9461,6 @@
 0.0.0.0 refer85.outster.com
 0.0.0.0 referral.topbucks.com
 0.0.0.0 referral.vod.topbucks.com
-0.0.0.0 refrisopra.casa
 0.0.0.0 refund-int3rac.com
 0.0.0.0 regcure.software-phile.com
 0.0.0.0 regie.espace-plus.net
@@ -9452,7 +9470,6 @@
 0.0.0.0 registry-cleaners-compared.com
 0.0.0.0 registry-error-cleaner.com
 0.0.0.0 registrycleaner.onlinedownloads.org
-0.0.0.0 reinsuptow.casa
 0.0.0.0 reklamanet.net
 0.0.0.0 related-ads.com
 0.0.0.0 relaxsearch.uphero.com
@@ -9510,7 +9527,6 @@
 0.0.0.0 reseller.sexyads.com
 0.0.0.0 reselling-corp.com
 0.0.0.0 reservationszone.com
-0.0.0.0 reservedstore.shop
 0.0.0.0 resetcibc-logincibc.com
 0.0.0.0 residence.bunkerhilltradingco.info
 0.0.0.0 resize.mantisadnetwork.com
@@ -9541,6 +9557,7 @@
 0.0.0.0 revoke-dashboard.com
 0.0.0.0 revolution.ign.us.intellitxt.com
 0.0.0.0 rewardsnow.co.uk
+0.0.0.0 rezerwacja78104.pl
 0.0.0.0 rg.revolvermaps.com
 0.0.0.0 rh.revolvermaps.com
 0.0.0.0 rhads.sv.publicus.com
@@ -9561,7 +9578,6 @@
 0.0.0.0 ristorante53.it
 0.0.0.0 ristorantebiri.it
 0.0.0.0 ristoranteilmedioevo.it
-0.0.0.0 rivaledent.casa
 0.0.0.0 rivalo.network
 0.0.0.0 rivasearchpage.com
 0.0.0.0 rjmwqf.com
@@ -9767,6 +9783,7 @@
 0.0.0.0 s.youmi.net
 0.0.0.0 s01.delivery.addynamo.com
 0.0.0.0 s02.flagcounter.com
+0.0.0.0 s03.flagcounter.com
 0.0.0.0 s0b.bluestreak.com
 0.0.0.0 s1-tracking.adalyser.com
 0.0.0.0 s1.aspservice.jp
@@ -10221,6 +10238,7 @@
 0.0.0.0 sin1.g.adnxs.com
 0.0.0.0 sin3-ib.sin1.geoadnxs.com
 0.0.0.0 sindelfingen-haarentfernung.de
+0.0.0.0 sinera.org
 0.0.0.0 sinettrk.com
 0.0.0.0 single.upsight-api.com
 0.0.0.0 siniature.com
@@ -10228,7 +10246,6 @@
 0.0.0.0 sirdexs.com
 0.0.0.0 siriuscontenttest.112.2o7.net
 0.0.0.0 sirokad.net
-0.0.0.0 sistemacronetrio.pro
 0.0.0.0 site.adform.com
 0.0.0.0 site.falconbucks.com
 0.0.0.0 siteadvisor.com-br.site
@@ -10256,6 +10273,7 @@
 0.0.0.0 skinmedica.122.2o7.net
 0.0.0.0 skip.oewabox.at
 0.0.0.0 sktv.numpet.com
+0.0.0.0 skypefr.com
 0.0.0.0 skypicker-api.infinario.com
 0.0.0.0 skysport.oewabox.at
 0.0.0.0 slack-app.net
@@ -10331,6 +10349,7 @@
 0.0.0.0 slowmac.tech
 0.0.0.0 slowmacfaster.trade
 0.0.0.0 smaato-server.thinknearhub.com
+0.0.0.0 smallspacefurnitureco.shop
 0.0.0.0 smart-ad.sakura.ne.jp
 0.0.0.0 smart.hola.com
 0.0.0.0 smart.link
@@ -10592,7 +10611,6 @@
 0.0.0.0 staging.j.eclick.vn
 0.0.0.0 stagolk.com
 0.0.0.0 stags.peer39.net
-0.0.0.0 stakemanerix6-pro.pages.dev
 0.0.0.0 stampen.adtlgc.com
 0.0.0.0 stampen.linkpulse.com
 0.0.0.0 stanbridgeestate.com
@@ -10653,7 +10671,6 @@
 0.0.0.0 static.crakbanner.com
 0.0.0.0 static.customers.fptad.com
 0.0.0.0 static.da1.vip.prod.criteo.net
-0.0.0.0 static.dynad.net
 0.0.0.0 static.freenet.de
 0.0.0.0 static.freeskreen.com
 0.0.0.0 static.gfx.streamate.com
@@ -10788,6 +10805,7 @@
 0.0.0.0 storknet.us.intellitxt.com
 0.0.0.0 storyhu.numpet.com
 0.0.0.0 stportal.eclick.vn
+0.0.0.0 stream-syseprex.live
 0.0.0.0 stream1.livefyre.com
 0.0.0.0 streamdiag.livejasmin.com
 0.0.0.0 strrget.za.com
@@ -10863,7 +10881,7 @@
 0.0.0.0 svd2.adtlgc.com
 0.0.0.0 svpro7.oewabox.at
 0.0.0.0 sw.interpolls.com
-0.0.0.0 swaplisprohub-digital.pages.dev
+0.0.0.0 swarovski-sale.store
 0.0.0.0 sweetchicks.net
 0.0.0.0 sweetsforfree.com
 0.0.0.0 swflightinfo.bond
@@ -10986,6 +11004,7 @@
 0.0.0.0 tags.extole.com
 0.0.0.0 tags.fly-ads.net
 0.0.0.0 tags.hypeads.org
+0.0.0.0 tags.mediaforge.com
 0.0.0.0 tags.native-ad.net
 0.0.0.0 tags.t.tailtarget.com
 0.0.0.0 tags.viewdeos.com
@@ -11528,13 +11547,19 @@
 0.0.0.0 trstwcard.icu
 0.0.0.0 truevalue.d2.sc.omtrdc.net
 0.0.0.0 truly0-non7.cfd
+0.0.0.0 truly0-voluptate32.cfd
+0.0.0.0 truly1-cum25.cfd
+0.0.0.0 truly1-et95.cfd
+0.0.0.0 truly1-nihil96.cfd
 0.0.0.0 truly1-perspiciatis75.cfd
 0.0.0.0 truly1-quam7.cfd
 0.0.0.0 truly4-beatae97.cfd
 0.0.0.0 truly5-doloribus48.cfd
 0.0.0.0 truly6-neque36.cfd
 0.0.0.0 truly6-veritatis30.cfd
+0.0.0.0 truly8-aut11.cfd
 0.0.0.0 truly8-iure55.cfd
+0.0.0.0 truly9-facilis13.cfd
 0.0.0.0 truly9-ipsum70.cfd
 0.0.0.0 trusearch.net
 0.0.0.0 trusturl.top
@@ -11701,6 +11726,7 @@
 0.0.0.0 ue.applovin.com
 0.0.0.0 uedata.amazon.com
 0.0.0.0 uelbdc74fn.s.ad6media.fr
+0.0.0.0 ug8omd.motefapakufinani.info
 0.0.0.0 ugo.eu-adcenter.net
 0.0.0.0 ui.clevernt.com
 0.0.0.0 ui.ppjol.com
@@ -11865,7 +11891,6 @@
 0.0.0.0 v5.viayonetici.com
 0.0.0.0 v6.viayonetici.com
 0.0.0.0 v7.viayonetici.com
-0.0.0.0 v8push.pinsightmedia.com
 0.0.0.0 va-pool.2o7.net
 0.0.0.0 va.5.p2l.info
 0.0.0.0 va1.vip.prod.criteo.com
@@ -11916,7 +11941,6 @@
 0.0.0.0 verify.rambler-profile.site
 0.0.0.0 verizon.adhaven.com
 0.0.0.0 verizonwireless.112.2o7.net
-0.0.0.0 vertexinviolex.com
 0.0.0.0 very-koi.com
 0.0.0.0 vesti.azovona.com
 0.0.0.0 vet-us-east-1.track.smaato.net
@@ -11983,6 +12007,7 @@
 0.0.0.0 vinted.ogloszeniesze8965496.cfd
 0.0.0.0 vinted.payu-zakupteraz.cfd
 0.0.0.0 vinted.pi-577125.lat
+0.0.0.0 vinted.pi-75721.click
 0.0.0.0 vinted.pi-765178.lat
 0.0.0.0 vinted.pl-56435634529744345.xyz
 0.0.0.0 vinted.pl-564356345345645634345.xyz
@@ -12046,6 +12071,7 @@
 0.0.0.0 vpn4test.net
 0.0.0.0 vq91811.com
 0.0.0.0 vq918450.com
+0.0.0.0 vredova-sl.online
 0.0.0.0 vroku-bis-1.vidazoo.com
 0.0.0.0 vrsmicros38msfteducationstorepr.112.2o7.net
 0.0.0.0 vruqlimoxu.site
@@ -12067,6 +12093,7 @@
 0.0.0.0 vytomi.gotrackier.com
 0.0.0.0 vz-cdn2.contentabc.com
 0.0.0.0 vz-cdn2.trafficjunky.net
+0.0.0.0 w.admedia.com
 0.0.0.0 w.ahalogy.com
 0.0.0.0 w.extreme-dm.com
 0.0.0.0 w.inmobi.cn
@@ -12358,6 +12385,7 @@
 0.0.0.0 womenshoopss.numpet.com
 0.0.0.0 womenshoopusa.numpet.com
 0.0.0.0 woocommerce01.datatrics.com
+0.0.0.0 woodcraftroomco.shop
 0.0.0.0 woodplans.sa.com
 0.0.0.0 wordpresscom.skimlinks.com
 0.0.0.0 wordstore.net
@@ -12425,6 +12453,7 @@
 0.0.0.0 wsback2b.prod.cloud.ogury.io
 0.0.0.0 wsc1.webspectator.com
 0.0.0.0 wspeed.qq.com
+0.0.0.0 wspieramyize.online
 0.0.0.0 wss.analyticacdn.com
 0.0.0.0 wss.ezca.asia
 0.0.0.0 wsus.kasperskyantivirus.net
@@ -12470,7 +12499,6 @@
 0.0.0.0 www.010929f0ofi3.skin
 0.0.0.0 www.01097978.sbs
 0.0.0.0 www.017gj.com
-0.0.0.0 www.01winbet.org
 0.0.0.0 www.01x.r4e5t4.pics
 0.0.0.0 www.02453.eu.cc
 0.0.0.0 www.02clientsr.byethost33.com
@@ -13042,6 +13070,7 @@
 0.0.0.0 www.73.zu4wlo.cfd
 0.0.0.0 www.7346572.top
 0.0.0.0 www.736009.eu.cc
+0.0.0.0 www.73ox9w26ve8be6.click
 0.0.0.0 www.74-152-51-34.cprapid.com
 0.0.0.0 www.74-152-64-113.cprapid.com
 0.0.0.0 www.74-152-65-232.cprapid.com
@@ -13763,7 +13792,6 @@
 0.0.0.0 www.alderpatch.digital
 0.0.0.0 www.alderquill.digital
 0.0.0.0 www.aldersonvenus.com
-0.0.0.0 www.aldi-flashsale.shop
 0.0.0.0 www.aldi-uk.diamondbackquebracho.shop
 0.0.0.0 www.aldi-uk.jadegrotto.shop
 0.0.0.0 www.aldi-uk.medusavera.shop
@@ -18940,6 +18968,7 @@
 0.0.0.0 www.alovelnor.com
 0.0.0.0 www.alpendiffe.casa
 0.0.0.0 www.alpenwertor.pro
+0.0.0.0 www.alpha-ai.biz
 0.0.0.0 www.alpha-trade-ai.top
 0.0.0.0 www.alphaamint.top
 0.0.0.0 www.alphaguide.shop
@@ -18962,9 +18991,7 @@
 0.0.0.0 www.alpivesta.company
 0.0.0.0 www.alpivesta.solutions
 0.0.0.0 www.alpivestasoftware.com
-0.0.0.0 www.alquervino-app.pro
 0.0.0.0 www.alquervino.digital
-0.0.0.0 www.alquervino.live
 0.0.0.0 www.alrentacz.online
 0.0.0.0 www.altanegrayx-es.online
 0.0.0.0 www.altanegrayx.com
@@ -18985,6 +19012,7 @@
 0.0.0.0 www.althoryven-ai.pro
 0.0.0.0 www.althoryvenai-it.sbs
 0.0.0.0 www.althoryvenai.digital
+0.0.0.0 www.althoryvenai.org
 0.0.0.0 www.altinkapital.pro
 0.0.0.0 www.altitrading.digital
 0.0.0.0 www.altovarendrixopiniones.pro
@@ -19129,7 +19157,7 @@
 0.0.0.0 www.ancla-fianzovera.live
 0.0.0.0 www.ancla-fianzovera.net
 0.0.0.0 www.ancla-fianzovera.site
-0.0.0.0 www.ancora-gpt-pro.com
+0.0.0.0 www.ancoragptpro.online
 0.0.0.0 www.ancorancapartners.com
 0.0.0.0 www.ancorapenhavanca.net
 0.0.0.0 www.ancrage-valnex.shop
@@ -19255,6 +19283,7 @@
 0.0.0.0 www.apricotquayaisle.shop
 0.0.0.0 www.apricotquaycorner.shop
 0.0.0.0 www.apricotquaydepot.shop
+0.0.0.0 www.aprilil.com
 0.0.0.0 www.aproxtrack2.com
 0.0.0.0 www.aptcortexatom.online
 0.0.0.0 www.apteline-pl.com
@@ -19357,7 +19386,6 @@
 0.0.0.0 www.arstzvn.cyou
 0.0.0.0 www.arstzxv.bond
 0.0.0.0 www.arstzxv.cyou
-0.0.0.0 www.arszvro.lat
 0.0.0.0 www.arszxfv.bond
 0.0.0.0 www.art-offer.com
 0.0.0.0 www.art-piano-revive.base44.app
@@ -19541,6 +19569,7 @@
 0.0.0.0 www.aukcja122.shop
 0.0.0.0 www.aukcja136.shop
 0.0.0.0 www.aukcja190.shop
+0.0.0.0 www.aukcja3136.shop
 0.0.0.0 www.aukcja316.shop
 0.0.0.0 www.aukcja522.shop
 0.0.0.0 www.aukcja536.cfd
@@ -19565,6 +19594,7 @@
 0.0.0.0 www.aureaai-hr.online
 0.0.0.0 www.aureainvexussoftware.digital
 0.0.0.0 www.aurefondaise.digital
+0.0.0.0 www.aurelia-matrix-gpt.org
 0.0.0.0 www.aurelissevantecourt-fr.com
 0.0.0.0 www.aurelissevantecourt-ia.com
 0.0.0.0 www.aureolin-frieze.shop
@@ -19580,7 +19610,6 @@
 0.0.0.0 www.aurevance.digital
 0.0.0.0 www.aureviatrade.cfd
 0.0.0.0 www.aureviatradexsolution.shop
-0.0.0.0 www.aurevion-fnc.com
 0.0.0.0 www.aurex-capital.shop
 0.0.0.0 www.aurextradeai.org
 0.0.0.0 www.aurilio-valtrion.pro
@@ -19684,7 +19713,6 @@
 0.0.0.0 www.averilaj.com
 0.0.0.0 www.averimonte-ai.com
 0.0.0.0 www.averimonte.digital
-0.0.0.0 www.averimonte.live
 0.0.0.0 www.averimonte.online
 0.0.0.0 www.averimonte.sbs
 0.0.0.0 www.averoxtrader1ai.com
@@ -19782,7 +19810,6 @@
 0.0.0.0 www.azwruz.skillviv.com
 0.0.0.0 www.azxcrsv.eu.cc
 0.0.0.0 www.azxcrt.eu.cc
-0.0.0.0 www.azxrtra.bond
 0.0.0.0 www.azzanbaruf.store
 0.0.0.0 www.azzurmadre.store
 0.0.0.0 www.azzurri-ai.com
@@ -19830,6 +19857,7 @@
 0.0.0.0 www.bakemeshary.top
 0.0.0.0 www.bakepathary.top
 0.0.0.0 www.bakiwe.top
+0.0.0.0 www.bakojun.top
 0.0.0.0 www.bakunam.space
 0.0.0.0 www.balancorglobal.space
 0.0.0.0 www.balassst.com
@@ -19847,6 +19875,7 @@
 0.0.0.0 www.baluardofondetto.click
 0.0.0.0 www.baluartivo.space
 0.0.0.0 www.bambioolit.casa
+0.0.0.0 www.bamirire.top
 0.0.0.0 www.ban3ers.ero-advertising.com
 0.0.0.0 www.ban4ers.ero-advertising.com
 0.0.0.0 www.bananarepubic.com
@@ -19905,6 +19934,7 @@
 0.0.0.0 www.basedledgeratom.digital
 0.0.0.0 www.baselabo.heteml.net
 0.0.0.0 www.basiliskbalsa.shop
+0.0.0.0 www.basketinion-ie.pro
 0.0.0.0 www.bastion-bondorage.top
 0.0.0.0 www.bastion-mintlund.cfd
 0.0.0.0 www.bastionbondorage.com
@@ -19913,7 +19943,6 @@
 0.0.0.0 www.bastionmintlund-pt.online
 0.0.0.0 www.basusaf.top
 0.0.0.0 www.bathroom-essentials.shop
-0.0.0.0 www.bator-erleltaros.pro
 0.0.0.0 www.batorerleltaros.digital
 0.0.0.0 www.batticeles.store
 0.0.0.0 www.batumodaltama.cyou
@@ -19975,6 +20004,7 @@
 0.0.0.0 www.bedrockmonvex-ai.com
 0.0.0.0 www.beead.co.uk
 0.0.0.0 www.beegallerybd.com
+0.0.0.0 www.begutiji.top
 0.0.0.0 www.behdja.com
 0.0.0.0 www.beheerflvsebox.com
 0.0.0.0 www.beinveronsoft.com
@@ -20159,6 +20189,7 @@
 0.0.0.0 www.biograbiss.casa
 0.0.0.0 www.biomerimor.store
 0.0.0.0 www.bioreviko.com
+0.0.0.0 www.bipamabu.top
 0.0.0.0 www.biquaoutso.store
 0.0.0.0 www.birch-dune.com
 0.0.0.0 www.birch-kapitvale.online
@@ -20168,6 +20199,7 @@
 0.0.0.0 www.birchwealthholmai.com
 0.0.0.0 www.bireadofa.lovable.app
 0.0.0.0 www.birikim-fonculuk.digital
+0.0.0.0 www.birikimcepte.pro
 0.0.0.0 www.birikimfonculuk.click
 0.0.0.0 www.birikimfonculuk.shop
 0.0.0.0 www.birke-vermostein.org
@@ -20232,7 +20264,6 @@
 0.0.0.0 www.bitkelttrade-soft.com
 0.0.0.0 www.bitkelttrade.pro
 0.0.0.0 www.bitlocker.net
-0.0.0.0 www.bitmaremi.net
 0.0.0.0 www.bitmaxair9solution.shop
 0.0.0.0 www.bitmeridian-ai-apps.com
 0.0.0.0 www.bitmeridianaitech.com
@@ -20266,6 +20297,7 @@
 0.0.0.0 www.bittanore.online
 0.0.0.0 www.bitter-wood-815a.angelitatitus372bob3-c04.workers.dev
 0.0.0.0 www.bittotanore.digital
+0.0.0.0 www.bittradeai.sbs
 0.0.0.0 www.bittrexglobal.cl-cliente.com
 0.0.0.0 www.bitvanta.sbs
 0.0.0.0 www.bitvolutaibot.com
@@ -20318,7 +20350,6 @@
 0.0.0.0 www.blick-montrevexsystem.com
 0.0.0.0 www.blick-news.top
 0.0.0.0 www.blick99-mont41.live
-0.0.0.0 www.blickano-de.net
 0.0.0.0 www.blinkgroeisaldis.com
 0.0.0.0 www.blinkvermogenier.com
 0.0.0.0 www.blizzerdproai.uk
@@ -20396,14 +20427,12 @@
 0.0.0.0 www.bolasdisap.store
 0.0.0.0 www.bold-accrudency-cz.online
 0.0.0.0 www.bold-capholmpro.com
-0.0.0.0 www.bold-ledgithance.live
 0.0.0.0 www.bold-scene-4907.athenasandy3349wr3-ac3.workers.dev
 0.0.0.0 www.boldaccrudency.com
 0.0.0.0 www.boldcraft.rest
 0.0.0.0 www.boldequitor.com
 0.0.0.0 www.boldkapstead.store
 0.0.0.0 www.boldledgithance-app.net
-0.0.0.0 www.boldledgithance-app.pro
 0.0.0.0 www.boldledgithance.digital
 0.0.0.0 www.boldportaldenure.com
 0.0.0.0 www.boldreckonavence.click
@@ -20452,7 +20481,6 @@
 0.0.0.0 www.boostaloxi2usolution.com
 0.0.0.0 www.boostavagepro.digital
 0.0.0.0 www.boostaxid2u.shop
-0.0.0.0 www.boostaxisd2u.org
 0.0.0.0 www.boostfertinexai.site
 0.0.0.0 www.boostfertinexaisoftware.digital
 0.0.0.0 www.boostforteoark.shop
@@ -20508,6 +20536,7 @@
 0.0.0.0 www.bourseline.app
 0.0.0.0 www.bousserineinsights.com
 0.0.0.0 www.boussolefondoire.store
+0.0.0.0 www.boutiquevaleur.com
 0.0.0.0 www.bovecrecaje-ai.com
 0.0.0.0 www.bovecrecaje.digital
 0.0.0.0 www.bovedincustody.store
@@ -20601,6 +20630,7 @@
 0.0.0.0 www.brigaderub.store
 0.0.0.0 www.bright-dividenward-uk.com
 0.0.0.0 www.bright-kapitune-au.com
+0.0.0.0 www.bright-keepsomery.com
 0.0.0.0 www.bright-mintwarrant.live
 0.0.0.0 www.bright-nano-vdrk875.shipstatic.com
 0.0.0.0 www.brightbondiferage.com
@@ -20689,6 +20719,7 @@
 0.0.0.0 www.bruttcostu.store
 0.0.0.0 www.bruyere-gainif.live
 0.0.0.0 www.bruyeregainifsoft.com
+0.0.0.0 www.bruyerwealthaise.cfd
 0.0.0.0 www.bruyerwealthaise.click
 0.0.0.0 www.bruyerwealthaise.net
 0.0.0.0 www.bruzavendro.shop
@@ -20808,7 +20839,6 @@
 0.0.0.0 www.bvondaruven-official.net
 0.0.0.0 www.bvondaruven.tech
 0.0.0.0 www.bvzrtsy.eu.cc
-0.0.0.0 www.bwdfght.click
 0.0.0.0 www.bxzrvst.eu.cc
 0.0.0.0 www.bxzsrth.icu
 0.0.0.0 www.bxzsrtn.icu
@@ -20852,7 +20882,6 @@
 0.0.0.0 www.c31kcg.quantumfuturedev.buzz
 0.0.0.0 www.c7de771d.supcenter.berlin
 0.0.0.0 www.c8q3r7z.cyou
-0.0.0.0 www.cab3heoib.cfd
 0.0.0.0 www.cabedencia-avaliacao.click
 0.0.0.0 www.cabedenciatech.com
 0.0.0.0 www.cabeles.com
@@ -20865,6 +20894,7 @@
 0.0.0.0 www.cadence-orvixa.club
 0.0.0.0 www.cadiatalaya.info
 0.0.0.0 www.cadillacescalade.com
+0.0.0.0 www.cadrufen.com
 0.0.0.0 www.cae8pwvkdvz9lysyfx2j.s3.amazonaws.com
 0.0.0.0 www.caevstl.bond
 0.0.0.0 www.caevstl.eu.cc
@@ -20886,11 +20916,13 @@
 0.0.0.0 www.calarixtrader1-8.com
 0.0.0.0 www.calazesala.casa
 0.0.0.0 www.calcuinalv.store
+0.0.0.0 www.caldera-vision-ai.org
+0.0.0.0 www.calderavision-ai.org
+0.0.0.0 www.calderavisionai.org
 0.0.0.0 www.calderive-ai.com
 0.0.0.0 www.caldoravirexon-click.pages.dev
 0.0.0.0 www.caldoravirexon.click
 0.0.0.0 www.caldoravirexon.digital
-0.0.0.0 www.caldovren.net
 0.0.0.0 www.calfdturnc.store
 0.0.0.0 www.caliena.shop
 0.0.0.0 www.californiastateparks.com
@@ -21064,11 +21096,11 @@
 0.0.0.0 www.cauzaldoreserve.space
 0.0.0.0 www.cavalbawdi.store
 0.0.0.0 www.caveaposti.store
-0.0.0.0 www.cavelziano.pro
 0.0.0.0 www.cavendruqio.shop
 0.0.0.0 www.cavilnarco.store
 0.0.0.0 www.cavomexir.shop
 0.0.0.0 www.cavorqueno.it
+0.0.0.0 www.cavorqueno.net
 0.0.0.0 www.cavorqueno.sbs
 0.0.0.0 www.cavzomelix.shop
 0.0.0.0 www.cavzunelix.shop
@@ -21079,7 +21111,6 @@
 0.0.0.0 www.cbcnewsd.top
 0.0.0.0 www.cbj.mobilefuturetech.buzz
 0.0.0.0 www.ccbilleu.com
-0.0.0.0 www.ccc-new-pl.shop
 0.0.0.0 www.ccc-shoe.shop
 0.0.0.0 www.ccconsale.shop
 0.0.0.0 www.cckvk.aidev-future.buzz
@@ -21091,6 +21122,7 @@
 0.0.0.0 www.ce9e7450.dennec-systems.de
 0.0.0.0 www.cecinglori.store
 0.0.0.0 www.cedaraether.top
+0.0.0.0 www.cedarandcoppershop.online
 0.0.0.0 www.cedarandgraincraft.com
 0.0.0.0 www.cedarcapvale-ai.com
 0.0.0.0 www.cedarhinge.com
@@ -21101,6 +21133,7 @@
 0.0.0.0 www.cedarwillowmart.shop
 0.0.0.0 www.cedarwillowpantry.shop
 0.0.0.0 www.cedarzinsvault.store
+0.0.0.0 www.cegumi.top
 0.0.0.0 www.celadon-buskin.shop
 0.0.0.0 www.celadon-curragh.shop
 0.0.0.0 www.celadon-escarpin.shop
@@ -21175,6 +21208,7 @@
 0.0.0.0 www.ceucapito.store
 0.0.0.0 www.cevsterflax-ai.com
 0.0.0.0 www.cevsterflax-ai.uk
+0.0.0.0 www.cewuvoka.top
 0.0.0.0 www.ceyloninvest-lk.live
 0.0.0.0 www.ceyloninvest-soft.pro
 0.0.0.0 www.ceyloninvest.tech
@@ -21364,14 +21398,12 @@
 0.0.0.0 www.clair-termelance.com
 0.0.0.0 www.clairamasse.com
 0.0.0.0 www.clairamasse.org
-0.0.0.0 www.claire-nantivonce.net
 0.0.0.0 www.claire-partavoir-fr.com
 0.0.0.0 www.claire-partavoir.com
 0.0.0.0 www.claire-partavoir.net
 0.0.0.0 www.claire-partavoir.online
 0.0.0.0 www.clairemarcheon.club
 0.0.0.0 www.clairenantivonce.digital
-0.0.0.0 www.clairenantivonce.net
 0.0.0.0 www.clairepartavoir.sbs
 0.0.0.0 www.clairezontbankcards.pro
 0.0.0.0 www.clairfondivo.space
@@ -21429,6 +21461,7 @@
 0.0.0.0 www.cleanvvmagic.com
 0.0.0.0 www.clear-stowment.top
 0.0.0.0 www.clear-tallidorance.org
+0.0.0.0 www.clear-yieldascent.site
 0.0.0.0 www.clearacreonline.com
 0.0.0.0 www.clearalgorithm.com
 0.0.0.0 www.clearancesale-eu.shop
@@ -21488,6 +21521,7 @@
 0.0.0.0 www.cloudverge.uk
 0.0.0.0 www.clounchomji.xyz
 0.0.0.0 www.clovercraftshop.com
+0.0.0.0 www.cloverhatch.top
 0.0.0.0 www.cloverhush.digital
 0.0.0.0 www.clownsong.com
 0.0.0.0 www.club.acidit.net
@@ -22032,6 +22066,7 @@
 0.0.0.0 www.cucchdishe.store
 0.0.0.0 www.cuci.nl
 0.0.0.0 www.cudodet.top
+0.0.0.0 www.cudugiki.top
 0.0.0.0 www.cuentavalia.com
 0.0.0.0 www.cuentavoria.com
 0.0.0.0 www.culi-joi-portal.base44.app
@@ -22060,13 +22095,13 @@
 0.0.0.0 www.cumbrevaltaris.solutions
 0.0.0.0 www.cumbrevalterise.click
 0.0.0.0 www.cumbroinvestar.pro
+0.0.0.0 www.cumiduvu.top
 0.0.0.0 www.cumpatdobandura.com
 0.0.0.0 www.cumpatdobandura.shop
 0.0.0.0 www.cumulvenza.pro
 0.0.0.0 www.cunhalvormarkets.com
 0.0.0.0 www.cunhalvormarkets.digital
 0.0.0.0 www.cuotafy.org
-0.0.0.0 www.cuotaneo-ar.live
 0.0.0.0 www.cuotaneo.digital
 0.0.0.0 www.cuotaseren.com
 0.0.0.0 www.cupremazzu.casa
@@ -22074,7 +22109,6 @@
 0.0.0.0 www.curriphysi.store
 0.0.0.0 www.cuspidefinoble.digital
 0.0.0.0 www.custodencia.com
-0.0.0.0 www.custodiacoretrix.com
 0.0.0.0 www.custodostra-ai.com
 0.0.0.0 www.custodostra-jp.com
 0.0.0.0 www.custodostraai.com
@@ -22095,7 +22129,6 @@
 0.0.0.0 www.cvoitt.cyou
 0.0.0.0 www.cvoity.sbs
 0.0.0.0 www.cvtyfh.bond
-0.0.0.0 www.cvzrtsy.icu
 0.0.0.0 www.cw.nu
 0.0.0.0 www.cws.conviva.com
 0.0.0.0 www.cx.zskal.live
@@ -22159,9 +22192,9 @@
 0.0.0.0 www.dacohim.top
 0.0.0.0 www.dacryglori.casa
 0.0.0.0 www.dacunanza.com
+0.0.0.0 www.dadejo.top
 0.0.0.0 www.dadparty.com
 0.0.0.0 www.daea.ero-advertising.com
-0.0.0.0 www.daevrny.bond
 0.0.0.0 www.dafalad.top
 0.0.0.0 www.dafupaji.top
 0.0.0.0 www.dagrenso.click
@@ -22184,6 +22217,7 @@
 0.0.0.0 www.damarnilaitek.store
 0.0.0.0 www.damncheapguns.com
 0.0.0.0 www.dance-alarm.de
+0.0.0.0 www.daneri.top
 0.0.0.0 www.danetad.top
 0.0.0.0 www.dangdangflow.com
 0.0.0.0 www.dangote-ng.pro
@@ -22266,6 +22300,8 @@
 0.0.0.0 www.ddsttw.live
 0.0.0.0 www.de.whitetip.gr
 0.0.0.0 www.deal29.com
+0.0.0.0 www.dealerienai.biz
+0.0.0.0 www.dealhaven.shop
 0.0.0.0 www.dealmart-eu.shop
 0.0.0.0 www.dealmeshora.info
 0.0.0.0 www.dealresponse.com
@@ -22303,7 +22339,7 @@
 0.0.0.0 www.defaultinternet.com
 0.0.0.0 www.defleposte.store
 0.0.0.0 www.deflorationvirgins.com
-0.0.0.0 www.deft-swaphaldine.live
+0.0.0.0 www.deft-thriftovane.com
 0.0.0.0 www.deft-thriftovane.live
 0.0.0.0 www.deft-thriftovane.pro
 0.0.0.0 www.deftmeritonace.digital
@@ -22581,6 +22617,7 @@
 0.0.0.0 www.dhlirstoaw.cc
 0.0.0.0 www.dhlis.click
 0.0.0.0 www.dhlisb.click
+0.0.0.0 www.dhlisv.click
 0.0.0.0 www.dhlitgrsl.top
 0.0.0.0 www.dhlitmgel.top
 0.0.0.0 www.dhljf.sbs
@@ -22608,6 +22645,7 @@
 0.0.0.0 www.dhlmsaorn.top
 0.0.0.0 www.dhlniobuk.top
 0.0.0.0 www.dhlnzygqe.top
+0.0.0.0 www.dhloh.click
 0.0.0.0 www.dhloia.top
 0.0.0.0 www.dhloiq.top
 0.0.0.0 www.dhlonlins.top
@@ -22650,6 +22688,7 @@
 0.0.0.0 www.dhltgrkuu.top
 0.0.0.0 www.dhlue.cc
 0.0.0.0 www.dhluwvrvn.top
+0.0.0.0 www.dhlvf.icu
 0.0.0.0 www.dhlvis.cyou
 0.0.0.0 www.dhlvisz.top
 0.0.0.0 www.dhlvryhif.top
@@ -22716,7 +22755,6 @@
 0.0.0.0 www.dignusbase.com
 0.0.0.0 www.digramoks.casa
 0.0.0.0 www.diguaosses.store
-0.0.0.0 www.dijkai.com
 0.0.0.0 www.dilagreere.store
 0.0.0.0 www.dilegcarpi.store
 0.0.0.0 www.dilolscimm.store
@@ -23313,6 +23351,7 @@
 0.0.0.0 www.dnlvrth.eu.cc
 0.0.0.0 www.dnlvrtj.eu.cc
 0.0.0.0 www.dnlvrtk.eu.cc
+0.0.0.0 www.dnlvrtl.com
 0.0.0.0 www.dnlvrto.eu.cc
 0.0.0.0 www.dnlvrtx.eu.cc
 0.0.0.0 www.dnlvrtz.eu.cc
@@ -23340,7 +23379,6 @@
 0.0.0.0 www.dnlwlki.top
 0.0.0.0 www.dnlwlkj.top
 0.0.0.0 www.dnlwxa.top
-0.0.0.0 www.dnpfa.net
 0.0.0.0 www.dnrlvst.cfd
 0.0.0.0 www.dnrlvsx.cfd
 0.0.0.0 www.dnrlvsy.cfd
@@ -23380,7 +23418,6 @@
 0.0.0.0 www.domainfwding.com
 0.0.0.0 www.domains.extenders.click
 0.0.0.0 www.domena788944.shop
-0.0.0.0 www.dometec.digital
 0.0.0.0 www.dominion-valnex.click
 0.0.0.0 www.dominvance.space
 0.0.0.0 www.domivelloxor.org
@@ -23448,6 +23485,7 @@
 0.0.0.0 www.dospijosta-hr.pro
 0.0.0.0 www.dospijosta.com
 0.0.0.0 www.dospijosta.live
+0.0.0.0 www.dospijosta.sbs
 0.0.0.0 www.dospiliste.com
 0.0.0.0 www.dospjelnik.org
 0.0.0.0 www.dosttawka.lat
@@ -23472,6 +23510,7 @@
 0.0.0.0 www.dowdenphotography.com
 0.0.0.0 www.downloads-whatsapp.com
 0.0.0.0 www.downloads.fmcgtp.com
+0.0.0.0 www.dowuri.top
 0.0.0.0 www.doz.primor.top
 0.0.0.0 www.dozoutlets.shop
 0.0.0.0 www.dp-medien.eu
@@ -23631,7 +23670,6 @@
 0.0.0.0 www.dvondaluron.net
 0.0.0.0 www.dvorakjanjeclovek.github.io
 0.0.0.0 www.dvsfgtz.bond
-0.0.0.0 www.dvzrtsy.bond
 0.0.0.0 www.dw9120.live
 0.0.0.0 www.dwaju3.gasthof-schoenblick.eu
 0.0.0.0 www.dwclick.com
@@ -23772,7 +23810,6 @@
 0.0.0.0 www.edentgalac.store
 0.0.0.0 www.edentpaleo.store
 0.0.0.0 www.edgartran.lovable.app
-0.0.0.0 www.edge-ai-de.com
 0.0.0.0 www.edgefintralis.net
 0.0.0.0 www.edgevaultra-solution.com
 0.0.0.0 www.edifice-gainlux.cfd
@@ -23840,6 +23877,7 @@
 0.0.0.0 www.eldzbt.snapstar.pl
 0.0.0.0 www.electriftizz.digital
 0.0.0.0 www.elektrogear.com
+0.0.0.0 www.elektroraj.com
 0.0.0.0 www.elemeincie.store
 0.0.0.0 www.elementfinds.com
 0.0.0.0 www.elencrumin.store
@@ -23886,6 +23924,7 @@
 0.0.0.0 www.elmundoty.info
 0.0.0.0 www.elontrixtrader71-ai.com
 0.0.0.0 www.elorarivenav.com
+0.0.0.0 www.eloriquechantevaux.org
 0.0.0.0 www.elorvique.shop
 0.0.0.0 www.elqandrix.shop
 0.0.0.0 www.elqorabeyondmotion.xyz
@@ -24019,6 +24058,7 @@
 0.0.0.0 www.equlumappai-br.online
 0.0.0.0 www.equlumappai-nl.com
 0.0.0.0 www.equlumappai.it
+0.0.0.0 www.equlumappai.sbs
 0.0.0.0 www.erbolesulc.store
 0.0.0.0 www.erdeimarvova.pro
 0.0.0.0 www.eremogaudio.it
@@ -24278,7 +24318,6 @@
 0.0.0.0 www.ezl.com
 0.0.0.0 www.ezmavandrix.shop
 0.0.0.0 www.ezopaxbit-system.com
-0.0.0.0 www.ezvxcro.casa
 0.0.0.0 www.f1f2f2.pics
 0.0.0.0 www.f2v8k1q.pics
 0.0.0.0 www.f58lm7.pufutolonozo.info
@@ -24431,6 +24470,7 @@
 0.0.0.0 www.feelminingia.com
 0.0.0.0 www.feetscarf.top
 0.0.0.0 www.fej3xoxvv.cfd
+0.0.0.0 www.fejota.top
 0.0.0.0 www.fekopyu.lovable.app
 0.0.0.0 www.fekuno.top
 0.0.0.0 www.felgiopony.com
@@ -24512,6 +24552,7 @@
 0.0.0.0 www.festteilmehrung.pro
 0.0.0.0 www.festzinsburg.shop
 0.0.0.0 www.fetisch-pornos.cxa.de
+0.0.0.0 www.fevantov.com
 0.0.0.0 www.fexenvance.info
 0.0.0.0 www.fexenvance.pro
 0.0.0.0 www.feyads.com
@@ -24637,6 +24678,7 @@
 0.0.0.0 www.finetorexsystem.pro
 0.0.0.0 www.fingeattin.store
 0.0.0.0 www.fingertimer.com
+0.0.0.0 www.fininvestpopolare.org
 0.0.0.0 www.finio5i-siol11.live
 0.0.0.0 www.finisedjoin.pro
 0.0.0.0 www.finmane-bitaristech.com
@@ -24763,6 +24805,7 @@
 0.0.0.0 www.flintfielddepot.shop
 0.0.0.0 www.flintfieldshelf.shop
 0.0.0.0 www.flintfieldstore.shop
+0.0.0.0 www.flintfundthorn-gb.online
 0.0.0.0 www.flintfundthorn.digital
 0.0.0.0 www.flintfundthornai.uk
 0.0.0.0 www.flinthorizon.digital
@@ -24797,7 +24840,6 @@
 0.0.0.0 www.fluidarroc.store
 0.0.0.0 www.fluidcapitalsolution.com
 0.0.0.0 www.fluirmercadopl.click
-0.0.0.0 www.flujocapital-ai.live
 0.0.0.0 www.flujocapital.digital
 0.0.0.0 www.fluorsuper.store
 0.0.0.0 www.fluorvanag.store
@@ -24823,7 +24865,6 @@
 0.0.0.0 www.focusextrabladet.top
 0.0.0.0 www.fodofauvia.store
 0.0.0.0 www.fog-go.shop
-0.0.0.0 www.fogalix-de.net
 0.0.0.0 www.fogstarlitecho.xyz
 0.0.0.0 www.foited.us.cc
 0.0.0.0 www.fokusvexfinsoftware.com
@@ -24889,6 +24930,7 @@
 0.0.0.0 www.formuedomme-no.pro
 0.0.0.0 www.formueriet.live
 0.0.0.0 www.formuholm.net
+0.0.0.0 www.formuholm.org
 0.0.0.0 www.formvipham-1stbeoz3.bussinessnoticemetaemail.workers.dev
 0.0.0.0 www.formvipham-3gfokno6.commenow.workers.dev
 0.0.0.0 www.formvipham-80mnduoh.bussinessmetalanca.workers.dev
@@ -24998,7 +25040,6 @@
 0.0.0.0 www.francprofitence.shop
 0.0.0.0 www.frangignor.store
 0.0.0.0 www.frankdepositvaleapp-system.com
-0.0.0.0 www.frankmaturevance.net
 0.0.0.0 www.frankpledgentance.com
 0.0.0.0 www.franolonyx-fr.net
 0.0.0.0 www.franolonyx.online
@@ -25087,7 +25128,6 @@
 0.0.0.0 www.fruenriabb.store
 0.0.0.0 www.frugacella.click
 0.0.0.0 www.frugacella.sbs
-0.0.0.0 www.frugacelle-fr.pro
 0.0.0.0 www.frugalucra.casa
 0.0.0.0 www.frugomacel.store
 0.0.0.0 www.fruit-avorance.com
@@ -25134,6 +25174,7 @@
 0.0.0.0 www.fulcriacapital.store
 0.0.0.0 www.fulgor-valtrix-ai.sbs
 0.0.0.0 www.full-edition.info
+0.0.0.0 www.fulltraffic.net
 0.0.0.0 www.fullzinfo.pl
 0.0.0.0 www.fumifsuttr.casa
 0.0.0.0 www.fumigtwirl.store
@@ -25195,7 +25236,6 @@
 0.0.0.0 www.futuro-seguro-es.com
 0.0.0.0 www.futurodexlinksystem.com
 0.0.0.0 www.futurouomo.it
-0.0.0.0 www.fuvastz.bond
 0.0.0.0 www.fuvestz.bond
 0.0.0.0 www.fuzz1-pulse99.live
 0.0.0.0 www.fvbnwrs.eu.cc
@@ -25255,6 +25295,7 @@
 0.0.0.0 www.gainverance-ca.online
 0.0.0.0 www.gainverance.digital
 0.0.0.0 www.gainwintz.com
+0.0.0.0 www.gajefi.top
 0.0.0.0 www.galdemiro.shop
 0.0.0.0 www.galdrevoq.live
 0.0.0.0 www.galdruvexio.shop
@@ -25316,6 +25357,7 @@
 0.0.0.0 www.garudakapitalo.store
 0.0.0.0 www.garudakapitalus.store
 0.0.0.0 www.garudakapitalza.store
+0.0.0.0 www.garupi.top
 0.0.0.0 www.gasthof-schoenblick.eu
 0.0.0.0 www.gastro-serwis.lovable.app
 0.0.0.0 www.gata.ero-advertising.com
@@ -25325,7 +25367,6 @@
 0.0.0.0 www.gauventis.digital
 0.0.0.0 www.gavelandcap.com
 0.0.0.0 www.gavironodeum.click
-0.0.0.0 www.gavrelvanto.net
 0.0.0.0 www.gavrithfundmere.uk
 0.0.0.0 www.gavulenor.info
 0.0.0.0 www.gayileactp.shop
@@ -25362,7 +25403,6 @@
 0.0.0.0 www.genetraxai-bot.com
 0.0.0.0 www.genforumgenealogy.com
 0.0.0.0 www.genhhbb.shop
-0.0.0.0 www.genius-loyalty-program.com
 0.0.0.0 www.genova-valuten.click
 0.0.0.0 www.genovavaluten.click
 0.0.0.0 www.gentbeurswend.digital
@@ -25395,7 +25435,6 @@
 0.0.0.0 www.getsmart.com
 0.0.0.0 www.getspecialgifts.com
 0.0.0.0 www.getstradivarius.top
-0.0.0.0 www.gettrade-ai.live
 0.0.0.0 www.gettradeai.co.uk
 0.0.0.0 www.gettradeai.digital
 0.0.0.0 www.getvandanovak.shop
@@ -25475,7 +25514,6 @@
 0.0.0.0 www.globalnordicinvest.live
 0.0.0.0 www.globalshoppingmarket.shop
 0.0.0.0 www.globaltechinv.shop
-0.0.0.0 www.globaltransactfx.net
 0.0.0.0 www.globalwarming.pl
 0.0.0.0 www.globetrotting-culture.ru
 0.0.0.0 www.globlepoker.com
@@ -25558,6 +25596,7 @@
 0.0.0.0 www.gongjag.shop
 0.0.0.0 www.gongostend.store
 0.0.0.0 www.goodblock.gladly.io
+0.0.0.0 www.goodcartau.com
 0.0.0.0 www.gooddeserve.skin
 0.0.0.0 www.goodtk.shop
 0.0.0.0 www.googdiy.com
@@ -25743,6 +25782,7 @@
 0.0.0.0 www.gryovota.com
 0.0.0.0 www.gryvota.com
 0.0.0.0 www.gscz8a.eromy.pl
+0.0.0.0 www.gsksale-eu.shop
 0.0.0.0 www.gswtzkr.eu.cc
 0.0.0.0 www.gtefondvik.digital
 0.0.0.0 www.gtohk.eu.cc
@@ -25764,7 +25804,6 @@
 0.0.0.0 www.guidepath.digital
 0.0.0.0 www.guilderleigh-mews.live
 0.0.0.0 www.guilderleighmews.pro
-0.0.0.0 www.guineaton-bullionby.live
 0.0.0.0 www.guineatonbullionby.digital
 0.0.0.0 www.guitabit.com
 0.0.0.0 www.gujoro-mejili.info
@@ -25776,7 +25815,6 @@
 0.0.0.0 www.gustadroid.com
 0.0.0.0 www.guvenbirikhan.pro
 0.0.0.0 www.guyafidexpro.pro
-0.0.0.0 www.gvbnwrs.bond
 0.0.0.0 www.gve4.h2q8m4x.pics
 0.0.0.0 www.gvmbtvdg.shop
 0.0.0.0 www.gvplatform.pro
@@ -25823,6 +25861,7 @@
 0.0.0.0 www.hajoopteg.com
 0.0.0.0 www.halaltradeai-bd.com
 0.0.0.0 www.halaltradeai.live
+0.0.0.0 www.halanine-jadidar.sbs
 0.0.0.0 www.halavero.com
 0.0.0.0 www.halconfonderia.store
 0.0.0.0 www.halconinvernio.store
@@ -25883,7 +25922,6 @@
 0.0.0.0 www.haulvec.shop
 0.0.0.0 www.haut-prosperon.digital
 0.0.0.0 www.hauterendemis.digital
-0.0.0.0 www.hautiercalyron-ai.com
 0.0.0.0 www.hautiercalyron-platform.com
 0.0.0.0 www.hautprofitoire.digital
 0.0.0.0 www.hautprosperon.digital
@@ -26167,7 +26205,6 @@
 0.0.0.0 www.hsdfgkz.eu.cc
 0.0.0.0 www.hsecompany.continuant.cc
 0.0.0.0 www.hsfhtzb.eu.cc
-0.0.0.0 www.hswtzkv.bond
 0.0.0.0 www.hsy5.t2m9w4b.cyou
 0.0.0.0 www.hth1g.mangaadsnetwork.pics
 0.0.0.0 www.httpsofficial-pl.sbs
@@ -26179,6 +26216,7 @@
 0.0.0.0 www.hubowaf.digital
 0.0.0.0 www.hubtraffic.com
 0.0.0.0 www.huedmetaligu.casa
+0.0.0.0 www.hufohena.top
 0.0.0.0 www.huge-gay-cock.com
 0.0.0.0 www.hugedomains.com
 0.0.0.0 www.hugesector.com
@@ -26450,6 +26488,7 @@
 0.0.0.0 www.indexlidexpro.digital
 0.0.0.0 www.indexlidexpro.shop
 0.0.0.0 www.indiaspela.casa
+0.0.0.0 www.indiceona-gpt.net
 0.0.0.0 www.indiceonagpt-fr.pro
 0.0.0.0 www.indiceonagpt.org
 0.0.0.0 www.indiceonagpt.pro
@@ -26721,6 +26760,7 @@
 0.0.0.0 www.invescorum-digital.pages.dev
 0.0.0.0 www.invest-globally.sbs
 0.0.0.0 www.investai-software.digital
+0.0.0.0 www.investaicapital.sbs
 0.0.0.0 www.investbot-digital.pages.dev
 0.0.0.0 www.investicijskaplatformahep.org
 0.0.0.0 www.investicnaplatformaai.digital
@@ -26805,7 +26845,6 @@
 0.0.0.0 www.irzandulo.shop
 0.0.0.0 www.irzomavexio.shop
 0.0.0.0 www.is1.clixgalore.com
-0.0.0.0 www.isbankasi.live
 0.0.0.0 www.isbankasiyatirimplatformu.click
 0.0.0.0 www.isbankplatformu.digital
 0.0.0.0 www.ischipigli.store
@@ -26915,6 +26954,7 @@
 0.0.0.0 www.ja9mjg.motefapakufinani.info
 0.0.0.0 www.jackpotcasinojeux.com
 0.0.0.0 www.jackwolfskins.com
+0.0.0.0 www.jackwolfskinsonline.shop
 0.0.0.0 www.jacqueruth.com
 0.0.0.0 www.jadeharboraisle.shop
 0.0.0.0 www.jadeharborcorner.shop
@@ -27048,6 +27088,7 @@
 0.0.0.0 www.jorneva.digital
 0.0.0.0 www.jorqemavi.shop
 0.0.0.0 www.jorvexumali.shop
+0.0.0.0 www.josocu.top
 0.0.0.0 www.jospirauvexel.digital
 0.0.0.0 www.josselect.shop
 0.0.0.0 www.journalpoint.click
@@ -27078,6 +27119,7 @@
 0.0.0.0 www.jtjrwewsa.my.id
 0.0.0.0 www.jtyla.live
 0.0.0.0 www.juao.marcin.cfd
+0.0.0.0 www.judotahi.top
 0.0.0.0 www.jufore.top
 0.0.0.0 www.jugdf.hair
 0.0.0.0 www.juhigo.top
@@ -27093,7 +27135,6 @@
 0.0.0.0 www.juniperstakereach.shop
 0.0.0.0 www.juniperthread.digital
 0.0.0.0 www.junipertrace.digital
-0.0.0.0 www.juntos-adelante.com
 0.0.0.0 www.jusagaji.top
 0.0.0.0 www.just-devisire.pro
 0.0.0.0 www.justdebug.com
@@ -27117,7 +27158,6 @@
 0.0.0.0 www.jvying.com
 0.0.0.0 www.jxliu.com
 0.0.0.0 www.jxol04.fenomenologyphotoartgallery.eu
-0.0.0.0 www.jysk-pl-online.shop
 0.0.0.0 www.jysks.fashiongroupmk.com
 0.0.0.0 www.jythos.shop
 0.0.0.0 www.jytmhgf4.lovable.app
@@ -27140,6 +27180,7 @@
 0.0.0.0 www.kafirprofits-ai.sbs
 0.0.0.0 www.kafirprofitsai.live
 0.0.0.0 www.kafirprofitsai.org
+0.0.0.0 www.kafivane.top
 0.0.0.0 www.kahramananas.com
 0.0.0.0 www.kailywoodl.casa
 0.0.0.0 www.kaiser-handelai.net
@@ -27163,7 +27204,6 @@
 0.0.0.0 www.kaldorvex.shop
 0.0.0.0 www.kaldovexian.shop
 0.0.0.0 www.kaldrenqio.shop
-0.0.0.0 www.kaldrevor-app.pro
 0.0.0.0 www.kaldrevor.com
 0.0.0.0 www.kaldrevor.digital
 0.0.0.0 www.kalmfundrelix.digital
@@ -27343,8 +27383,10 @@
 0.0.0.0 www.kestrelfundive.store
 0.0.0.0 www.kestrelharborbasket.shop
 0.0.0.0 www.kestrelharbormarket.shop
+0.0.0.0 www.kevika.top
 0.0.0.0 www.kevzani.shop
 0.0.0.0 www.kexorvundio.shop
+0.0.0.0 www.key-location.info
 0.0.0.0 www.keybinary.com
 0.0.0.0 www.keydommarkets.store
 0.0.0.0 www.keystonerendex.store
@@ -27401,7 +27443,6 @@
 0.0.0.0 www.kingfreetube.com
 0.0.0.0 www.kingpsucci.store
 0.0.0.0 www.kingseoexpert.com
-0.0.0.0 www.kingswaytrust.net
 0.0.0.0 www.kipasdenim.com
 0.0.0.0 www.kipp9291-039.best
 0.0.0.0 www.kiprimesoftware.pro
@@ -27410,6 +27451,7 @@
 0.0.0.0 www.kiraxaridavotelinovisiravani.com
 0.0.0.0 www.kirtj.beauty
 0.0.0.0 www.kishangarhlawcollege.com
+0.0.0.0 www.kitaeczaebal.shop
 0.0.0.0 www.kitaramarketplace.com
 0.0.0.0 www.kitchentablegang.org
 0.0.0.0 www.kitrader.click
@@ -27477,7 +27519,6 @@
 0.0.0.0 www.kol72832-58d2f9.netlify.app
 0.0.0.0 www.kolujuju.top
 0.0.0.0 www.komfortalpaca.shop
-0.0.0.0 www.konak-indexalix.com
 0.0.0.0 www.konceptseven.com
 0.0.0.0 www.koncrayzdomn.com
 0.0.0.0 www.konkotr4ncheeth-es.online
@@ -27624,6 +27665,7 @@
 0.0.0.0 www.kurepemukitofakaxa.life
 0.0.0.0 www.kurierjournal.co
 0.0.0.0 www.kuripazutuxefexo.info
+0.0.0.0 www.kurmseli.com
 0.0.0.0 www.kursvermberg.digital
 0.0.0.0 www.kusobupu.top
 0.0.0.0 www.kusoczeksala24p.shop
@@ -27703,7 +27745,6 @@
 0.0.0.0 www.lamisrod.adyditdamisatiob.com
 0.0.0.0 www.lamnganvuong.store
 0.0.0.0 www.lamphuhung.store
-0.0.0.0 www.lampo-pregiandovia.net
 0.0.0.0 www.lampyswiatlo.pl
 0.0.0.0 www.lancacapitorio.store
 0.0.0.0 www.lancerto.store
@@ -27796,7 +27837,6 @@
 0.0.0.0 www.laxinexotarizuno.com
 0.0.0.0 www.laxizentovexotavo.click
 0.0.0.0 www.layers.ero-advertising.com
-0.0.0.0 www.lazmenavia.net
 0.0.0.0 www.lazofevafifozikupamu.life
 0.0.0.0 www.lazofincore.click
 0.0.0.0 www.lazqendro.shop
@@ -28142,7 +28182,6 @@
 0.0.0.0 www.livene.pl
 0.0.0.0 www.liveorigamirisk.com
 0.0.0.0 www.liverainews.top
-0.0.0.0 www.livertanol-pt.com
 0.0.0.0 www.livetickettv.com
 0.0.0.0 www.livewell.net
 0.0.0.0 www.livingonline-eu.shop
@@ -28231,7 +28270,6 @@
 0.0.0.0 www.logitechlogitechglobal.112.2o7.net
 0.0.0.0 www.logoswitch.com
 0.0.0.0 www.logotyresa.lovable.app
-0.0.0.0 www.logowanie-epuap-gov-com.com
 0.0.0.0 www.logowanieipko.michaelumzugsservice.com
 0.0.0.0 www.lograsoria-ar.com
 0.0.0.0 www.lograsoria.online
@@ -28317,7 +28355,6 @@
 0.0.0.0 www.lotus-holdasca.live
 0.0.0.0 www.lotus-holdasca.online
 0.0.0.0 www.lotusholdasca.digital
-0.0.0.0 www.lougchanmp.com
 0.0.0.0 www.loup-capitange.net
 0.0.0.0 www.loup-capitange.org
 0.0.0.0 www.loupcapitange-bot.com
@@ -28329,7 +28366,6 @@
 0.0.0.0 www.loxvane.com
 0.0.0.0 www.loyal-paycore-app.pro
 0.0.0.0 www.loyal-rendvasance.com
-0.0.0.0 www.loyal-rendvasance.live
 0.0.0.0 www.loyalcautemane.com
 0.0.0.0 www.loyalcautemane.digital
 0.0.0.0 www.loyalvaultex.store
@@ -28367,10 +28403,13 @@
 0.0.0.0 www.lucerna-edge-gpt.org
 0.0.0.0 www.lucerna-edgegpt.net
 0.0.0.0 www.lucerna-edgegpt.org
+0.0.0.0 www.lucernaedgegpt-app.com
 0.0.0.0 www.lucernaedgegpt.com
 0.0.0.0 www.lucernaedgegptai.org
+0.0.0.0 www.lucernaedgegptapp.com
 0.0.0.0 www.lucernaedgegptapp.digital
 0.0.0.0 www.lucernaedgegptapp.live
+0.0.0.0 www.lucernaedgegptapp.net
 0.0.0.0 www.lucernaedgegptapp.online
 0.0.0.0 www.lucernaedgegptapp.org
 0.0.0.0 www.lucid-profit-ai-tech.com
@@ -28385,6 +28424,8 @@
 0.0.0.0 www.lucrantai.company
 0.0.0.0 www.lucrantapp.it
 0.0.0.0 www.lucraremig.casa
+0.0.0.0 www.lucratica-ia.sbs
+0.0.0.0 www.lucrianza.pro
 0.0.0.0 www.lucrum-intellectum-gb.top
 0.0.0.0 www.lucrum-intellectum.ca
 0.0.0.0 www.lucrum-intellectum.com
@@ -28678,7 +28719,6 @@
 0.0.0.0 www.marvendra.top
 0.0.0.0 www.marventarovelia.com
 0.0.0.0 www.mascheffin.store
-0.0.0.0 www.mashinkazlaja.shop
 0.0.0.0 www.masonsemid.store
 0.0.0.0 www.massagetherapybyjuli.com
 0.0.0.0 www.massifinvestalieuk.com
@@ -28760,6 +28800,7 @@
 0.0.0.0 www.mee-requityaris.it
 0.0.0.0 www.meer-dividbrook.org
 0.0.0.0 www.meer-dividbrook.sbs
+0.0.0.0 www.meerbaat-ventures-nl.site
 0.0.0.0 www.meerbaat-ventures.site
 0.0.0.0 www.meerbaatventuresapp.com
 0.0.0.0 www.meerdividbrook-cz.live
@@ -28820,7 +28861,6 @@
 0.0.0.0 www.merconderendaviepro.click
 0.0.0.0 www.meridalis.shop
 0.0.0.0 www.meridian-legal-official.com
-0.0.0.0 www.meridianforgegptai.net
 0.0.0.0 www.meridianfundale-ai.com
 0.0.0.0 www.meridianwaardex.store
 0.0.0.0 www.meridianwertek.store
@@ -29338,7 +29378,6 @@
 0.0.0.0 www.mytradex.shop
 0.0.0.0 www.mytrena.shop
 0.0.0.0 www.myupstox.com
-0.0.0.0 www.myvantagesignal-ai.net
 0.0.0.0 www.myveneziaprimegpt.org
 0.0.0.0 www.myvertexprime-app.com
 0.0.0.0 www.myvertexprimeai.org
@@ -29435,6 +29474,7 @@
 0.0.0.0 www.napoleonxplatform.digital
 0.0.0.0 www.naprasix.lovable.app
 0.0.0.0 www.narastnica.org
+0.0.0.0 www.narastnica.sbs
 0.0.0.0 www.nardovalorio.store
 0.0.0.0 www.naridarinovikiravexo.digital
 0.0.0.0 www.narifarikaro.digital
@@ -29552,7 +29592,6 @@
 0.0.0.0 www.nettvern-platform.com
 0.0.0.0 www.neupragenz.shop
 0.0.0.0 www.neurakapital.shop
-0.0.0.0 www.neuralink-ai.live
 0.0.0.0 www.neuratradeai.digital
 0.0.0.0 www.neuravela.es
 0.0.0.0 www.neuropaxai.click
@@ -29592,7 +29631,6 @@
 0.0.0.0 www.newsy9-saepe36.cfd
 0.0.0.0 www.newtone-ai.com
 0.0.0.0 www.newtsonclouds.digital
-0.0.0.0 www.nexaaitrading.net
 0.0.0.0 www.nexaconsult.info
 0.0.0.0 www.nexalvo-ia-57.online
 0.0.0.0 www.nexalvoria.site
@@ -29635,7 +29673,6 @@
 0.0.0.0 www.nexqorali.shop
 0.0.0.0 www.nexscalenetworkengine.com
 0.0.0.0 www.nextchainai.click
-0.0.0.0 www.nextfeatures.com
 0.0.0.0 www.nextgen4devtech.buzz
 0.0.0.0 www.nextgenalgo.pro
 0.0.0.0 www.nextgentrade.digital
@@ -29670,7 +29707,6 @@
 0.0.0.0 www.nhtt2.g7n1q6x.cyou
 0.0.0.0 www.nhypeboutique.shop
 0.0.0.0 www.nicarausan.store
-0.0.0.0 www.nicawuco.digital
 0.0.0.0 www.nicemice.cf
 0.0.0.0 www.nicetpreex.store
 0.0.0.0 www.niceway-system.click
@@ -29690,6 +29726,7 @@
 0.0.0.0 www.nigeriagovernment.pro
 0.0.0.0 www.nigja.com
 0.0.0.0 www.nihjt.cfd
+0.0.0.0 www.nijote.top
 0.0.0.0 www.nilahoojae.autos
 0.0.0.0 www.nilopalopexilivovaro.digital
 0.0.0.0 www.nilozavozunolivofexotuno.com
@@ -29825,6 +29862,7 @@
 0.0.0.0 www.nordhelm-gpt.net
 0.0.0.0 www.nordhelmgptbot.uk
 0.0.0.0 www.nordic-nook-living-guide.lovable.app
+0.0.0.0 www.nordicai-se.com
 0.0.0.0 www.nordicai.digital
 0.0.0.0 www.nordicpyldaqe.info
 0.0.0.0 www.nordiqo-apptech.com
@@ -29879,6 +29917,7 @@
 0.0.0.0 www.notkraisflax.com
 0.0.0.0 www.notrecommended.co.uk
 0.0.0.0 www.nottastros.store
+0.0.0.0 www.nourevalise-ai.org
 0.0.0.0 www.nourevalise-app.com
 0.0.0.0 www.nourishnovagem.click
 0.0.0.0 www.nourretance.com
@@ -29926,6 +29965,7 @@
 0.0.0.0 www.novoprinos-ai.live
 0.0.0.0 www.novoprinos-app.pro
 0.0.0.0 www.novoprinos-hr.live
+0.0.0.0 www.novoprinos.info
 0.0.0.0 www.novoprinos.live
 0.0.0.0 www.novoprinos.pro
 0.0.0.0 www.novosantiago.com
@@ -29952,7 +29992,6 @@
 0.0.0.0 www.noyaumodevo.online
 0.0.0.0 www.noyaumodevoia.shop
 0.0.0.0 www.npfa-dk.net
-0.0.0.0 www.npfp.live
 0.0.0.0 www.npfv.net
 0.0.0.0 www.npfv.pro
 0.0.0.0 www.nr-0560654.sbs
@@ -31854,7 +31893,6 @@
 0.0.0.0 www.orquenaro.pro
 0.0.0.0 www.orsays.shop
 0.0.0.0 www.orstznk.bond
-0.0.0.0 www.orsxcte.qpon
 0.0.0.0 www.orszxtd.eu.cc
 0.0.0.0 www.ortan.shop
 0.0.0.0 www.ortgsl.notimitolevupi.info
@@ -31992,7 +32030,6 @@
 0.0.0.0 www.ozarixtrade5pro.com
 0.0.0.0 www.ozfinitexsoft.digital
 0.0.0.0 www.ozonatory24.pl
-0.0.0.0 www.ozxrtva.bond
 0.0.0.0 www.p-g-e-ebok.ellectrical.com
 0.0.0.0 www.p-g-e.benouver.com.br
 0.0.0.0 www.p-g-e.greenstreetinvestments.co.za
@@ -32223,6 +32260,7 @@
 0.0.0.0 www.pecumerine.com
 0.0.0.0 www.peddlatrag.casa
 0.0.0.0 www.peeodivis.store
+0.0.0.0 www.pefebe.top
 0.0.0.0 www.peil-groeiendaat.net
 0.0.0.0 www.peilkoers-advisors.com
 0.0.0.0 www.pejojadi.space
@@ -32315,7 +32353,6 @@
 0.0.0.0 www.pewnyplan.top
 0.0.0.0 www.pewqskith.lovable.app
 0.0.0.0 www.pfeiltauschmehrat.com
-0.0.0.0 www.pfennigau-signale.net
 0.0.0.0 www.pfmgf8.kuripazutuxefexo.info
 0.0.0.0 www.pge-ebok.ellectrical.com
 0.0.0.0 www.pge.northivelle.sk
@@ -32334,6 +32371,7 @@
 0.0.0.0 www.pharnox.shop
 0.0.0.0 www.pheira-voltreksc-it.com
 0.0.0.0 www.pheira-voltreksc-it.net
+0.0.0.0 www.pheira-voltreksc-it.site
 0.0.0.0 www.pheira-voltreksc.pro
 0.0.0.0 www.pheira-voltreksc.top
 0.0.0.0 www.pheiravoltreksc.site
@@ -32470,6 +32508,7 @@
 0.0.0.0 www.pipamaturanepo.life
 0.0.0.0 www.pipstudioshop.shop
 0.0.0.0 www.piscirazzi.casa
+0.0.0.0 www.pisinolo.top
 0.0.0.0 www.pistipodom.casa
 0.0.0.0 www.pitakchon.com
 0.0.0.0 www.pitbull24hours.shop
@@ -32667,7 +32706,6 @@
 0.0.0.0 www.pl-aukcja910626.icu
 0.0.0.0 www.pl-autenticshop9497284.sbs
 0.0.0.0 www.pl-auth908124.shop
-0.0.0.0 www.pl-cyfrowerozwiazania.com
 0.0.0.0 www.pl-d-offer22231.sbs
 0.0.0.0 www.pl-d-ogloszenie-offer499229.cyou
 0.0.0.0 www.pl-databasehtt1ps8502834.sbs
@@ -32921,6 +32959,7 @@
 0.0.0.0 www.platalgestad.digital
 0.0.0.0 www.plateformederevenugaranti.click
 0.0.0.0 www.plateformederevenugarantiert.digital
+0.0.0.0 www.platenco-ia.sbs
 0.0.0.0 www.platform-ia.net
 0.0.0.0 www.platform.xtbpro.net
 0.0.0.0 www.platformadeinvestitii.digital
@@ -32929,7 +32968,6 @@
 0.0.0.0 www.platicz.com
 0.0.0.0 www.platinumedge.app
 0.0.0.0 www.platinumiris.vip
-0.0.0.0 www.platixor-ai.live
 0.0.0.0 www.platixorai.digital
 0.0.0.0 www.platnosc-online.xyz
 0.0.0.0 www.platnosc.sbs
@@ -33142,6 +33180,7 @@
 0.0.0.0 www.polinvex.shop
 0.0.0.0 www.polished-bird-4fa3.kariannedonato542ymm2-ece.workers.dev
 0.0.0.0 www.polished-field-74f1.katrinewade555kpr3.workers.dev
+0.0.0.0 www.polishpotterystudio.com
 0.0.0.0 www.polistarst.lovable.app
 0.0.0.0 www.polisub.pl
 0.0.0.0 www.politicalopinionsurvey.com
@@ -33320,6 +33359,7 @@
 0.0.0.0 www.priapseviz.casa
 0.0.0.0 www.prigipones.store
 0.0.0.0 www.prihodista.org
+0.0.0.0 www.prihodista.sbs
 0.0.0.0 www.prihranica.com
 0.0.0.0 www.prihranica.org
 0.0.0.0 www.priiceline.com
@@ -33616,6 +33656,7 @@
 0.0.0.0 www.pushedwebnews.com
 0.0.0.0 www.pussysaga.com
 0.0.0.0 www.pust4n.czachowska.pl
+0.0.0.0 www.putek.shop
 0.0.0.0 www.puzzlemestora.pro
 0.0.0.0 www.pv5g0a.pranoxelivantomu.life
 0.0.0.0 www.pvrszxc.eu.cc
@@ -33727,12 +33768,15 @@
 0.0.0.0 www.quant-ailtd.click
 0.0.0.0 www.quantaresco.it
 0.0.0.0 www.quantarillaz.es
+0.0.0.0 www.quantarillazes.site
 0.0.0.0 www.quantazzurrox.it
 0.0.0.0 www.quante-solerav.com
 0.0.0.0 www.quantelazzi.it
 0.0.0.0 www.quantelgpt.digital
+0.0.0.0 www.quanteliniv-it.site
 0.0.0.0 www.quanteliniv.it
 0.0.0.0 www.quanteliniv.pro
+0.0.0.0 www.quantelona.com
 0.0.0.0 www.quantelona.es
 0.0.0.0 www.quantelora.online
 0.0.0.0 www.quanteluzzo.it
@@ -33769,6 +33813,7 @@
 0.0.0.0 www.quantezinhox-platform.com
 0.0.0.0 www.quantezoriosystem.pro
 0.0.0.0 www.quantezoso.es
+0.0.0.0 www.quantezoso.net
 0.0.0.0 www.quantezottix.it
 0.0.0.0 www.quantezuelo.it
 0.0.0.0 www.quantgptv5.org
@@ -33783,6 +33828,7 @@
 0.0.0.0 www.quantium-flex.com
 0.0.0.0 www.quantium-flex.online
 0.0.0.0 www.quantiumflex.shop
+0.0.0.0 www.quantiva-pro.com
 0.0.0.0 www.quantivafinance-advisory.com
 0.0.0.0 www.quantivexie.digital
 0.0.0.0 www.quantlentlab.com
@@ -33955,6 +34001,7 @@
 0.0.0.0 www.raccohidin.casa
 0.0.0.0 www.racingandclassic.com
 0.0.0.0 www.rackusread.com
+0.0.0.0 www.racurure.top
 0.0.0.0 www.radacobretrx.shop
 0.0.0.0 www.radamagna-ai.shop
 0.0.0.0 www.radaperla.online
@@ -34040,6 +34087,7 @@
 0.0.0.0 www.ratheimmuc.casa
 0.0.0.0 www.ratifdiffu.store
 0.0.0.0 www.ratifproca.store
+0.0.0.0 www.ratunog.top
 0.0.0.0 www.rauberquell.com
 0.0.0.0 www.rausavkastikken-ai.com
 0.0.0.0 www.ravalizia-it.net
@@ -34055,7 +34103,6 @@
 0.0.0.0 www.ravilizia-es.online
 0.0.0.0 www.ravilizio.com
 0.0.0.0 www.ravmendulix.shop
-0.0.0.0 www.ravocuja.digital
 0.0.0.0 www.ravolendrix.shop
 0.0.0.0 www.ravolizia.com
 0.0.0.0 www.ravolizio-it.net
@@ -34194,6 +34241,7 @@
 0.0.0.0 www.renaphkastholm.pro
 0.0.0.0 www.renavest.top
 0.0.0.0 www.renavseek.store
+0.0.0.0 www.rendamaxprime.com
 0.0.0.0 www.rendavalia.com
 0.0.0.0 www.rendavoire-be.net
 0.0.0.0 www.rendavoire.click
@@ -34383,6 +34431,7 @@
 0.0.0.0 www.rezerwacja281095.click
 0.0.0.0 www.rezerwacja374212.click
 0.0.0.0 www.rezerwacja468173.click
+0.0.0.0 www.rezerwacja75121.click
 0.0.0.0 www.rezerwacja78104.pl
 0.0.0.0 www.rezerwacja785221.click
 0.0.0.0 www.rezerwacja829102.pl
@@ -34706,6 +34755,7 @@
 0.0.0.0 www.rustenkrestin-shop.pages.dev
 0.0.0.0 www.rustic-dawn.com
 0.0.0.0 www.rutewi.top
+0.0.0.0 www.rutokog.top
 0.0.0.0 www.ruvenmerit.com
 0.0.0.0 www.ruvexaneli.pro
 0.0.0.0 www.ruwukov.top
@@ -34715,6 +34765,7 @@
 0.0.0.0 www.ruxemavirio.shop
 0.0.0.0 www.ruzukuyabure.live
 0.0.0.0 www.ruzukuyabure.pro
+0.0.0.0 www.ruzvado-ai.sbs
 0.0.0.0 www.rverangli.store
 0.0.0.0 www.rwqegv.weryfi-392x.pl
 0.0.0.0 www.rwxwltuu.shop
@@ -34792,6 +34843,7 @@
 0.0.0.0 www.salentoguadagnerengine.click
 0.0.0.0 www.saliceffac.casa
 0.0.0.0 www.salikstock-xyz.pages.dev
+0.0.0.0 www.saliqomnnn.shop
 0.0.0.0 www.salliemaebenefits.com
 0.0.0.0 www.sallingbavn.top
 0.0.0.0 www.salonpopolsku.digital
@@ -34931,12 +34983,10 @@
 0.0.0.0 www.scuffers-uk.top
 0.0.0.0 www.scuffersde.top
 0.0.0.0 www.scufferseu-vip.top
-0.0.0.0 www.scuffersvip-eu.shop
 0.0.0.0 www.scuocdissy.casa
 0.0.0.0 www.scure.world
 0.0.0.0 www.scurenewpymntmanageoergkaerkmervi.cc.cd
 0.0.0.0 www.scyyjj.com
-0.0.0.0 www.sczenoksobacka.shop
 0.0.0.0 www.sdafewwedf.eu.cc
 0.0.0.0 www.sdafewwffh.eu.cc
 0.0.0.0 www.sdafewwxxh.eu.cc
@@ -34966,6 +35016,7 @@
 0.0.0.0 www.secoaavila.com
 0.0.0.0 www.secondsem.top
 0.0.0.0 www.secruramz0nc0m-membership-verifys-58192321321.165-154-235-17.cpanel.site
+0.0.0.0 www.secure-prizmex.com
 0.0.0.0 www.secure-verify-account.ddns.info
 0.0.0.0 www.secure-verify-info.ddns.info
 0.0.0.0 www.secure-verify-update.ddns.info
@@ -35311,7 +35362,6 @@
 0.0.0.0 www.skimsoutlets.top
 0.0.0.0 www.skimssale.top
 0.0.0.0 www.skincareds.com
-0.0.0.0 www.skinstrip.net
 0.0.0.0 www.skinsworkshop.com
 0.0.0.0 www.skinworkshops.com
 0.0.0.0 www.skjold-verdivik.com
@@ -35350,6 +35400,7 @@
 0.0.0.0 www.skynet.sportsbeech.com
 0.0.0.0 www.skyonlinegratis.com
 0.0.0.0 www.skypeclass.com
+0.0.0.0 www.skypefr.com
 0.0.0.0 www.skyperec.com
 0.0.0.0 www.skyrafinviox-cfd.pages.dev
 0.0.0.0 www.skyscash.top
@@ -35363,10 +35414,8 @@
 0.0.0.0 www.slatecoinex.cyou
 0.0.0.0 www.slawdhaka.com
 0.0.0.0 www.sledz.cc
-0.0.0.0 www.sledzenie.live
 0.0.0.0 www.sleepybrake.com
 0.0.0.0 www.slembricon.store
-0.0.0.0 www.slide-avonex400.live
 0.0.0.0 www.slidealoxiarkresena.digital
 0.0.0.0 www.slideapp.digital
 0.0.0.0 www.slideimovax200.digital
@@ -35522,7 +35571,6 @@
 0.0.0.0 www.solarocapital-tr.sbs
 0.0.0.0 www.solarpatrimeza.space
 0.0.0.0 www.solarstep.shop
-0.0.0.0 www.soldascosegnali.com
 0.0.0.0 www.soldivia.click
 0.0.0.0 www.soleilcapitange.shop
 0.0.0.0 www.soleilkapitange.digital
@@ -35882,6 +35930,7 @@
 0.0.0.0 www.stilabrunesia.com
 0.0.0.0 www.still-grass-fe1c.dallinkira850flm2.workers.dev
 0.0.0.0 www.stillgate.shop
+0.0.0.0 www.stimaranzia-it.site
 0.0.0.0 www.stipciumaipromaxv3.com
 0.0.0.0 www.stoatsbyradar.com
 0.0.0.0 www.stock3ki.com
@@ -35952,7 +36001,6 @@
 0.0.0.0 www.strenimmin.store
 0.0.0.0 www.stretdasse.store
 0.0.0.0 www.stricklyhouses.com
-0.0.0.0 www.strideluxorax.net
 0.0.0.0 www.striluxon.shop
 0.0.0.0 www.striluxon.top
 0.0.0.0 www.stripteas.com
@@ -36013,6 +36061,7 @@
 0.0.0.0 www.suishinportex.digital
 0.0.0.0 www.sujidye.info
 0.0.0.0 www.sujiku.top
+0.0.0.0 www.sulacodu.top
 0.0.0.0 www.suldan-dpgdx8ln8j5x.edgeone.dev
 0.0.0.0 www.sumangexapptech.com
 0.0.0.0 www.sumapo.org
@@ -36270,8 +36319,6 @@
 0.0.0.0 www.tallidansi.com
 0.0.0.0 www.talllafin.live
 0.0.0.0 www.tallyventic.com
-0.0.0.0 www.tallyvorage-app.pro
-0.0.0.0 www.tallyvorage.pro
 0.0.0.0 www.tallyvorage.shop
 0.0.0.0 www.tallyworthratings.space
 0.0.0.0 www.talmoruxrecensioni.pro
@@ -36351,6 +36398,7 @@
 0.0.0.0 www.tedieravve.store
 0.0.0.0 www.teerniimpor.store
 0.0.0.0 www.tegh.2rwr4rw.pics
+0.0.0.0 www.teglstesnen.asia
 0.0.0.0 www.tegqpyta.club
 0.0.0.0 www.tegypqt.click
 0.0.0.0 www.teknoloji-haberleri.cfd
@@ -36480,7 +36528,6 @@
 0.0.0.0 www.tenardship.digital
 0.0.0.0 www.tendravio.shop
 0.0.0.0 www.tenebrixkai.digital
-0.0.0.0 www.tenerazgo.net
 0.0.0.0 www.tenvixo.live
 0.0.0.0 www.tenvixosolution.pro
 0.0.0.0 www.teperenivatureki.info
@@ -36672,7 +36719,6 @@
 0.0.0.0 www.thriftidom-uk.pro
 0.0.0.0 www.thriftidom.biz
 0.0.0.0 www.thriftidom.click
-0.0.0.0 www.thriftivery-ai.net
 0.0.0.0 www.thriftivery.pro
 0.0.0.0 www.thriftybasket.shop
 0.0.0.0 www.thrivanship.com
@@ -36703,6 +36749,7 @@
 0.0.0.0 www.timberlya.com
 0.0.0.0 www.timbrancia.com
 0.0.0.0 www.timbrancia.site
+0.0.0.0 www.timbre-libranca.net
 0.0.0.0 www.timbrelibranca.com
 0.0.0.0 www.timelesshouseco.com
 0.0.0.0 www.timoninver.store
@@ -36807,6 +36854,7 @@
 0.0.0.0 www.topsposol.lovable.app
 0.0.0.0 www.toravelys-ai.com
 0.0.0.0 www.toravelys.com
+0.0.0.0 www.toravelys.sbs
 0.0.0.0 www.toravelysai-fr.com
 0.0.0.0 www.toravelysai.org
 0.0.0.0 www.toravelysai.tech
@@ -36843,6 +36891,7 @@
 0.0.0.0 www.totalencomenda.com
 0.0.0.0 www.totalenergies-ai.fr
 0.0.0.0 www.totalenergiesai.org
+0.0.0.0 www.totalenergiesai.sbs
 0.0.0.0 www.totazofemuke.life
 0.0.0.0 www.toucheng.shop
 0.0.0.0 www.toumingnilong.com
@@ -36932,6 +36981,7 @@
 0.0.0.0 www.traldo-capitanza.org
 0.0.0.0 www.traldocapitanza.live
 0.0.0.0 www.traldocapitanza.org
+0.0.0.0 www.traldocapitanza.sbs
 0.0.0.0 www.traldocapitanzatech.shop
 0.0.0.0 www.trallafin.live
 0.0.0.0 www.tralvenorgpt.click
@@ -37052,6 +37102,7 @@
 0.0.0.0 www.trigndiole.store
 0.0.0.0 www.trigocapitorio.space
 0.0.0.0 www.trilhar-finvia.pro
+0.0.0.0 www.trilhotrocamenca.site
 0.0.0.0 www.trimoncezaw.info
 0.0.0.0 www.trioccorkb.store
 0.0.0.0 www.trioj.buzz
@@ -37668,8 +37719,6 @@
 0.0.0.0 www.trxmatrixtrx-dk.com
 0.0.0.0 www.trxmatrixtrx.digital
 0.0.0.0 www.trxmatrixtrxia.com
-0.0.0.0 www.trygg-kapital.live
-0.0.0.0 www.tryggkapital-app.pro
 0.0.0.0 www.tryggkapitalengine.pro
 0.0.0.0 www.tryggovgestheim.digital
 0.0.0.0 www.tryggsparingai.digital
@@ -38035,6 +38084,7 @@
 0.0.0.0 www.valiafirme.com
 0.0.0.0 www.valianzorio-co.com
 0.0.0.0 www.valianzorio.online
+0.0.0.0 www.valianzorioco.com
 0.0.0.0 www.valicunkem.casa
 0.0.0.0 www.validusvault.com
 0.0.0.0 www.valimoreza-ai.com
@@ -38080,7 +38130,6 @@
 0.0.0.0 www.valsentura-ai.com
 0.0.0.0 www.valsentura.sbs
 0.0.0.0 www.valsontezza.digital
-0.0.0.0 www.valtenorax.live
 0.0.0.0 www.valtenorax.net
 0.0.0.0 www.valtorencapital.digital
 0.0.0.0 www.valtrevia-th.com
@@ -38169,13 +38218,11 @@
 0.0.0.0 www.vasterendlieu-app.click
 0.0.0.0 www.vasterendlieu.click
 0.0.0.0 www.vastfundria.shop
-0.0.0.0 www.vastgroeivarentie.net
 0.0.0.0 www.vasto-preciamiento-spain.top
 0.0.0.0 www.vastocambiante.click
 0.0.0.0 www.vastocambiante.digital
 0.0.0.0 www.vastofondizia.digital
 0.0.0.0 www.vastrekenvoogdij.com
-0.0.0.0 www.vathys-meridosaneia.live
 0.0.0.0 www.vathysmeridosaneia.shop
 0.0.0.0 www.vatilirulorenotela.life
 0.0.0.0 www.vatoridex-appsolution.com
@@ -38208,8 +38255,6 @@
 0.0.0.0 www.vecchiopools.com
 0.0.0.0 www.vectnova-ai.cfd
 0.0.0.0 www.vederhet-app.net
-0.0.0.0 www.vederhet.live
-0.0.0.0 www.vederhet.tech
 0.0.0.0 www.vedovsvele.store
 0.0.0.0 www.veenboldmeernetherlands.click
 0.0.0.0 www.vefipupumami.info
@@ -38265,7 +38310,6 @@
 0.0.0.0 www.velqonaris.site
 0.0.0.0 www.velqora-ai.org
 0.0.0.0 www.velquantaai.org
-0.0.0.0 www.velquarino-ch.pro
 0.0.0.0 www.velquarino.shop
 0.0.0.0 www.velquenor-ai-app.com
 0.0.0.0 www.velquenor-spain.top
@@ -38380,7 +38424,6 @@
 0.0.0.0 www.vetta-maturaggio.online
 0.0.0.0 www.vettadoromarkets.online
 0.0.0.0 www.vewunih.top
-0.0.0.0 www.vexandrix.live
 0.0.0.0 www.vexarilcormedax-dk.com
 0.0.0.0 www.vexmorulio.shop
 0.0.0.0 www.vexomirazorifaripexikento.click
@@ -38425,6 +38468,7 @@
 0.0.0.0 www.vigorfini.top
 0.0.0.0 www.vikgu.buzz
 0.0.0.0 www.vikingeurope.store
+0.0.0.0 www.vikingsale.store
 0.0.0.0 www.vilewoa.base44.app
 0.0.0.0 www.villageofsautee.com
 0.0.0.0 www.villainizi.casa
@@ -39623,7 +39667,6 @@
 0.0.0.0 www.vlaamswinstor.digital
 0.0.0.0 www.vlaguzgovo-aibot.com
 0.0.0.0 www.vlenkardu.net
-0.0.0.0 www.vlogarnost-si.pro
 0.0.0.0 www.vlogarnost-sl.com
 0.0.0.0 www.vlogarnost.digital
 0.0.0.0 www.vlotdexlink-platform.com
@@ -39649,6 +39692,7 @@
 0.0.0.0 www.vokr-gtavc.ic.cz
 0.0.0.0 www.volarealto.click
 0.0.0.0 www.volatitan-de.com
+0.0.0.0 www.volatitan-tr.site
 0.0.0.0 www.volatitan.digital
 0.0.0.0 www.volatitan.live
 0.0.0.0 www.volgabite.com
@@ -39658,7 +39702,6 @@
 0.0.0.0 www.volnexo.net
 0.0.0.0 www.volnexo.pl
 0.0.0.0 www.volnokreditoval.com
-0.0.0.0 www.volnokreditoval.pro
 0.0.0.0 www.voltanzaredillo-tech.com
 0.0.0.0 www.voltrekscsystem.shop
 0.0.0.0 www.voluninsig.store
@@ -39726,6 +39769,7 @@
 0.0.0.0 www.vuate-kusa.com
 0.0.0.0 www.vudodeo.com
 0.0.0.0 www.vuelnoxarizo.click
+0.0.0.0 www.vulemo.top
 0.0.0.0 www.vulturefanale.top
 0.0.0.0 www.vumon-visionpro.com
 0.0.0.0 www.vuramarketglobal.click
@@ -39734,6 +39778,7 @@
 0.0.0.0 www.vusera.shop
 0.0.0.0 www.vusicapital.click
 0.0.0.0 www.vutekutexifezeze.life
+0.0.0.0 www.vuwecu.top
 0.0.0.0 www.vuxelyamoi.pro
 0.0.0.0 www.vvbzijby.shop
 0.0.0.0 www.vvmigl.kamgroup.pl
@@ -40110,23 +40155,19 @@
 0.0.0.0 www.wrstzvf.eu.cc
 0.0.0.0 www.ws32q.r5x9b3k.pics
 0.0.0.0 www.wslvd3-x8ki-letl-twmt.n7.xano.io
+0.0.0.0 www.wspieramyize.online
 0.0.0.0 www.wsswsws.sbs
 0.0.0.0 www.wsw.ero-advertising.com
 0.0.0.0 www.wswss.top
 0.0.0.0 www.wta.ero-advertising.com
 0.0.0.0 www.wtisvzk.cc
 0.0.0.0 www.wtssvzk.cc
-0.0.0.0 www.wtsvze.click
 0.0.0.0 www.wtsvzkd.bond
 0.0.0.0 www.wtsvzkg.bond
 0.0.0.0 www.wtsvzkh.bond
 0.0.0.0 www.wtsvzkl.bond
 0.0.0.0 www.wtsvzkx.bond
 0.0.0.0 www.wtsvzkz.bond
-0.0.0.0 www.wtsvzr.click
-0.0.0.0 www.wtsvzt.click
-0.0.0.0 www.wtsvzw.click
-0.0.0.0 www.wtsvzy.click
 0.0.0.0 www.wtsvzzk.cc
 0.0.0.0 www.wttsvzk.cc
 0.0.0.0 www.wucaluki.top
@@ -40199,7 +40240,6 @@
 0.0.0.0 www.xalgm8.weryfikacja-832k.pl
 0.0.0.0 www.xalquverio.shop
 0.0.0.0 www.xaltor-c720-official.com
-0.0.0.0 www.xalvioxanalia.live
 0.0.0.0 www.xamurif.pro
 0.0.0.0 www.xanadu-buskin.shop
 0.0.0.0 www.xanadu-caftan.shop
@@ -40401,7 +40441,6 @@
 0.0.0.0 www.yourstats.net
 0.0.0.0 www.yp947t.skillviv.com
 0.0.0.0 www.ypf-investsoft.com
-0.0.0.0 www.ypf-invierte.live
 0.0.0.0 www.ypf-tradeai.com
 0.0.0.0 www.ypmadserver.com
 0.0.0.0 www.ypptdh.atmavidya.pl
@@ -40651,7 +40690,6 @@
 0.0.0.0 www.zielonsmyz.lovable.app
 0.0.0.0 www.zielonypark.top
 0.0.0.0 www.zilverrendaal.space
-0.0.0.0 www.zimocresceza-pt.live
 0.0.0.0 www.zimowe-okazj3545293.cfd
 0.0.0.0 www.zinccluster.digital
 0.0.0.0 www.zincthread.digital
@@ -40710,7 +40748,6 @@
 0.0.0.0 www.zootravel.com
 0.0.0.0 www.zop.flowcoda.com
 0.0.0.0 www.zoposai.pro
-0.0.0.0 www.zora-porostnica.pro
 0.0.0.0 www.zora-ulagoniste.net
 0.0.0.0 www.zoraporostnica.shop
 0.0.0.0 www.zorevantagpt-click.pages.dev
@@ -40945,6 +40982,7 @@
 0.0.0.0 x4.xclicks.net
 0.0.0.0 x5.xclicks.net
 0.0.0.0 x6.xclicks.net
+0.0.0.0 x7b1r6.lat
 0.0.0.0 xamateurpornlic.www1.biz
 0.0.0.0 xanax-online.dot.de
 0.0.0.0 xanax-online.run.to
@@ -41073,6 +41111,7 @@
 0.0.0.0 z1.adserver.com
 0.0.0.0 z1.extreme-dm.com
 0.0.0.0 z3.skdfoiqwjelmdkfser.ru
+0.0.0.0 z5p8w2.lat
 0.0.0.0 za-cdn.effectivemeasure.net
 0.0.0.0 za.zeroredirect1.com
 0.0.0.0 za2.zeroredirect8.com
@@ -41104,6 +41143,7 @@
 0.0.0.0 ze1.zeroredirect1.com
 0.0.0.0 zebutal.1.p2l.info
 0.0.0.0 zeldalily.us.intellitxt.com
+0.0.0.0 zelkavixqor.shop
 0.0.0.0 zenigameblinger.org
 0.0.0.0 zeroredirect.com
 0.0.0.0 zeroredirect12.com
