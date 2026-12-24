@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-23 09:42:02
+# WYGENEROWANO: 2026-12-24 09:57:25
 # KATEGORIA: social
-# RAZEM: 4494
+# RAZEM: 4485
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -113,7 +113,6 @@
 0.0.0.0 abtest-ch-hl.snssdk.com
 0.0.0.0 abtest-ch-hl.snssdk.com.w.kunluncan.com
 0.0.0.0 abtest-sg-tiktok.byteoversea.com
-0.0.0.0 abtest-sg.byteoversea.com
 0.0.0.0 abtest-va-tiktok.byteoversea.com.edgesuite.net
 0.0.0.0 abtest-va.byteoversea.com
 0.0.0.0 abtest-va.byteoversea.com.edgesuite.net
@@ -1268,7 +1267,6 @@
 0.0.0.0 dm.bytedance.com.w.cdngslb.com
 0.0.0.0 dm.bytedance.net
 0.0.0.0 dm.byteoversea.com
-0.0.0.0 dm.sgsnssdk.com
 0.0.0.0 dm.toutiao.com.bytedns.net
 0.0.0.0 dm.toutiao.com.w.cdngslb.com
 0.0.0.0 dm16-alisg.byteoversea.com
@@ -1556,7 +1554,6 @@
 0.0.0.0 h1.bytedance.map.fastly.net
 0.0.0.0 h5-ppx-activity-lq.snssdk.com
 0.0.0.0 h5-ppx-activity.snssdk.com
-0.0.0.0 h5.sgsnssdk.com
 0.0.0.0 h5.toutiao.com
 0.0.0.0 helo.sgsnssdk.com
 0.0.0.0 help.snapchat.com
@@ -1622,7 +1619,6 @@
 0.0.0.0 i1.sgsnssdk.com
 0.0.0.0 i15-tb.sgsnssdk.com
 0.0.0.0 i16-core.sgsnssdk.com
-0.0.0.0 i16-tb.sgsnssdk.com
 0.0.0.0 i2.pstatp.com
 0.0.0.0 i22-tb-quic.sgsnssdk.com
 0.0.0.0 i3.pstatp.com
@@ -1637,7 +1633,6 @@
 0.0.0.0 ib-lq.snssdk.com
 0.0.0.0 ib.snssdk.com.edgekey.net
 0.0.0.0 ib.snssdk.com.w.kunluncan.com
-0.0.0.0 ibytedtos.com
 0.0.0.0 ibytedtos.com.edgekey.net
 0.0.0.0 ibytedtos.com.edgesuite.net
 0.0.0.0 ibyteimg.com
@@ -3178,7 +3173,6 @@
 0.0.0.0 sf16-passport-sg.ibytedtos.com.edgekey.net
 0.0.0.0 sf16-passport-va.ibytedtos.com
 0.0.0.0 sf16-passport-va.ibytedtos.com.edgekey.net
-0.0.0.0 sf16-scmcdn-sg.ibytedtos.com
 0.0.0.0 sf16-scmcdn-va.ibytedtos.com
 0.0.0.0 sf16-secsvc-sg.ibytedtos.com
 0.0.0.0 sf16-security-sg.ibytedtos.com
@@ -3282,7 +3276,6 @@
 0.0.0.0 sgali3.l.byteoversea.net
 0.0.0.0 sgaup.bytedance.com
 0.0.0.0 sgpstatp.com
-0.0.0.0 sgsnssdk.com
 0.0.0.0 share-1070666956.ap-northeast-1.elb.amazonaws.com
 0.0.0.0 share-sg.snssdk.com
 0.0.0.0 share-test.musemuse.cn
@@ -3679,7 +3672,6 @@
 0.0.0.0 tp-paymva.snssdk.com
 0.0.0.0 tp-paysg.snssdk.com
 0.0.0.0 tpaw-use1.muscdn.com
-0.0.0.0 tr-shadow.snapchat.com
 0.0.0.0 tr-shadow2.snapchat.com
 0.0.0.0 tr2.snapchat.com
 0.0.0.0 track.toutiao.com
@@ -4399,7 +4391,6 @@
 0.0.0.0 www.byteicdn.com
 0.0.0.0 www.douyin.com
 0.0.0.0 www.hypstarcdn.com
-0.0.0.0 www.ibytedtos.com
 0.0.0.0 www.iesdouyin.com
 0.0.0.0 www.instagram.com
 0.0.0.0 www.intg.snapchat.com
