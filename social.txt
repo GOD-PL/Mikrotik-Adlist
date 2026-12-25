@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-24 09:57:25
+# WYGENEROWANO: 2026-12-25 09:59:55
 # KATEGORIA: social
-# RAZEM: 4485
+# RAZEM: 4488
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1420,6 +1420,7 @@
 0.0.0.0 f-moneyloan.snssdk.com
 0.0.0.0 f-moneyloantest.snssdk.com
 0.0.0.0 f-p-sandbox.snssdk.com
+0.0.0.0 f-p-va.isnssdk.com
 0.0.0.0 f-pay-rp.snssdk.com
 0.0.0.0 f.l.bytedns.net
 0.0.0.0 f3-ttcdn-tos.pstatp.com
@@ -4391,10 +4392,12 @@
 0.0.0.0 www.byteicdn.com
 0.0.0.0 www.douyin.com
 0.0.0.0 www.hypstarcdn.com
+0.0.0.0 www.ibytedtos.com
 0.0.0.0 www.iesdouyin.com
 0.0.0.0 www.instagram.com
 0.0.0.0 www.intg.snapchat.com
 0.0.0.0 www.ipstatp.com
+0.0.0.0 www.isnssdk.com
 0.0.0.0 www.ixigua.com
 0.0.0.0 www.muscdn.com
 0.0.0.0 www.musemuse.cn
