@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-28 10:59:35
+# WYGENEROWANO: 2026-12-29 10:34:57
 # KATEGORIA: social
-# RAZEM: 4492
+# RAZEM: 4480
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1197,7 +1197,6 @@
 0.0.0.0 content-recognition.snapchat.com
 0.0.0.0 coresite-iad-api1.l.byteoversea.net
 0.0.0.0 coresite-iad-v1.l.byteoversea.net
-0.0.0.0 crash.snssdk.com
 0.0.0.0 create.snapchat.com
 0.0.0.0 creator.toutiao.com
 0.0.0.0 creatormarketplace.tiktok.com
@@ -1267,7 +1266,6 @@
 0.0.0.0 dm.bytedance.com.w.cdngslb.com
 0.0.0.0 dm.bytedance.net
 0.0.0.0 dm.byteoversea.com
-0.0.0.0 dm.sgsnssdk.com
 0.0.0.0 dm.toutiao.com.bytedns.net
 0.0.0.0 dm.toutiao.com.w.cdngslb.com
 0.0.0.0 dm16-alisg.byteoversea.com
@@ -1303,7 +1301,6 @@
 0.0.0.0 douyincdn.com
 0.0.0.0 douyinvideo.net
 0.0.0.0 down.muscdn.com
-0.0.0.0 dpprofile.snssdk.com
 0.0.0.0 dpprofile.snssdk.com.w.kunluncan.com
 0.0.0.0 drop-black-hole.snssdk.com
 0.0.0.0 drop-l-aweme-hl.snssdk.com
@@ -1421,7 +1418,6 @@
 0.0.0.0 f-moneyloan.snssdk.com
 0.0.0.0 f-moneyloantest.snssdk.com
 0.0.0.0 f-p-sandbox.snssdk.com
-0.0.0.0 f-p-va.isnssdk.com
 0.0.0.0 f-pay-rp.snssdk.com
 0.0.0.0 f.l.bytedns.net
 0.0.0.0 f3-ttcdn-tos.pstatp.com
@@ -1556,7 +1552,6 @@
 0.0.0.0 h1.bytedance.map.fastly.net
 0.0.0.0 h5-ppx-activity-lq.snssdk.com
 0.0.0.0 h5-ppx-activity.snssdk.com
-0.0.0.0 h5.sgsnssdk.com
 0.0.0.0 h5.toutiao.com
 0.0.0.0 helo.sgsnssdk.com
 0.0.0.0 help.snapchat.com
@@ -1622,7 +1617,6 @@
 0.0.0.0 i1.sgsnssdk.com
 0.0.0.0 i15-tb.sgsnssdk.com
 0.0.0.0 i16-core.sgsnssdk.com
-0.0.0.0 i16-tb.sgsnssdk.com
 0.0.0.0 i2.pstatp.com
 0.0.0.0 i22-tb-quic.sgsnssdk.com
 0.0.0.0 i3.pstatp.com
@@ -2999,13 +2993,11 @@
 0.0.0.0 rocket.snssdk.com
 0.0.0.0 rocket.snssdk.com.w.kunluncan.com
 0.0.0.0 rsp.snapchat.com
-0.0.0.0 rtapplog.snssdk.com
 0.0.0.0 rtapplog.snssdk.com.w.kunluncan.com
 0.0.0.0 rtc-boe.byted.org
 0.0.0.0 rtc.bytedanceapi.com
 0.0.0.0 rtlog.musical.ly.edgekey.net
 0.0.0.0 rtlog.sgsnssdk.com
-0.0.0.0 rtlog.snssdk.com
 0.0.0.0 rtlog.snssdk.com.w.kunluncan.com
 0.0.0.0 rtmp-l11.tiktokcdn.liveplay.myqcloud.com
 0.0.0.0 rtmpup1.pstatp.com
@@ -3273,14 +3265,12 @@
 0.0.0.0 sg.byteoversea.com
 0.0.0.0 sg.isnssdk.com
 0.0.0.0 sg3.byteoversea.com
-0.0.0.0 sgali-dpprofile.byteoversea.com
 0.0.0.0 sgali-mcs.byteoversea.com.edgesuite.net
 0.0.0.0 sgali-wallet.byteoversea.com
 0.0.0.0 sgali1.ws.byteoversea.net
 0.0.0.0 sgali3.l.byteoversea.net
 0.0.0.0 sgaup.bytedance.com
 0.0.0.0 sgpstatp.com
-0.0.0.0 sgsnssdk.com
 0.0.0.0 share-1070666956.ap-northeast-1.elb.amazonaws.com
 0.0.0.0 share-sg.snssdk.com
 0.0.0.0 share-test.musemuse.cn
@@ -4095,7 +4085,6 @@
 0.0.0.0 va-proxy-ali.musical.ly
 0.0.0.0 va.isnssdk.com
 0.0.0.0 vaali-dpprofile-useast2a.byteoversea.com
-0.0.0.0 vaali-dpprofile.byteoversea.com
 0.0.0.0 vaali1.l.byteoversea.net
 0.0.0.0 varticle-frontier.snssdk.com
 0.0.0.0 vas-alisg.byteoversea.com
@@ -4401,7 +4390,6 @@
 0.0.0.0 www.instagram.com
 0.0.0.0 www.intg.snapchat.com
 0.0.0.0 www.ipstatp.com
-0.0.0.0 www.isnssdk.com
 0.0.0.0 www.ixigua.com
 0.0.0.0 www.muscdn.com
 0.0.0.0 www.musemuse.cn
