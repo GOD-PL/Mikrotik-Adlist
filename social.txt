@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2026-12-30 10:26:18
+# WYGENEROWANO: 2026-12-31 10:22:26
 # KATEGORIA: social
-# RAZEM: 4480
+# RAZEM: 4484
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1266,6 +1266,7 @@
 0.0.0.0 dm.bytedance.com.w.cdngslb.com
 0.0.0.0 dm.bytedance.net
 0.0.0.0 dm.byteoversea.com
+0.0.0.0 dm.sgsnssdk.com
 0.0.0.0 dm.toutiao.com.bytedns.net
 0.0.0.0 dm.toutiao.com.w.cdngslb.com
 0.0.0.0 dm16-alisg.byteoversea.com
@@ -1552,6 +1553,7 @@
 0.0.0.0 h1.bytedance.map.fastly.net
 0.0.0.0 h5-ppx-activity-lq.snssdk.com
 0.0.0.0 h5-ppx-activity.snssdk.com
+0.0.0.0 h5.sgsnssdk.com
 0.0.0.0 h5.toutiao.com
 0.0.0.0 helo.sgsnssdk.com
 0.0.0.0 help.snapchat.com
@@ -1617,6 +1619,7 @@
 0.0.0.0 i1.sgsnssdk.com
 0.0.0.0 i15-tb.sgsnssdk.com
 0.0.0.0 i16-core.sgsnssdk.com
+0.0.0.0 i16-tb.sgsnssdk.com
 0.0.0.0 i2.pstatp.com
 0.0.0.0 i22-tb-quic.sgsnssdk.com
 0.0.0.0 i3.pstatp.com
@@ -3271,6 +3274,7 @@
 0.0.0.0 sgali3.l.byteoversea.net
 0.0.0.0 sgaup.bytedance.com
 0.0.0.0 sgpstatp.com
+0.0.0.0 sgsnssdk.com
 0.0.0.0 share-1070666956.ap-northeast-1.elb.amazonaws.com
 0.0.0.0 share-sg.snssdk.com
 0.0.0.0 share-test.musemuse.cn
