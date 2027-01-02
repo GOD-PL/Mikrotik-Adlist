@@ -1,48 +1,48 @@
-STATS: 2027-01-01 10:48:45
+STATS: 2027-01-02 10:00:28
 ================================================================================
 
-SHARED: 503392
+SHARED: 505225
 
-ads: 260170 (total: 497525)
-extensions: 358515 (total: 740195)
-fakenews: 196 (total: 2187)
-fraud: 245560 (total: 285196)
-malicious: 695861 (total: 871844)
-other: 36851 (total: 199346)
-phishing: 193735 (total: 336652)
+ads: 260634 (total: 500027)
+extensions: 356349 (total: 733324)
+fakenews: 195 (total: 2187)
+fraud: 245575 (total: 285196)
+malicious: 696136 (total: 872167)
+other: 37134 (total: 199107)
+phishing: 193741 (total: 336245)
 ransomware: 1822 (total: 1904)
 redirect: 108545 (total: 108685)
 scam: 451499 (total: 468726)
 sites: 536 (total: 540)
-social: 4484 (total: 4666)
-spam: 255656 (total: 263133)
-tracking-and-telemetry: 78602 (total: 338885)
+social: 4476 (total: 4666)
+spam: 255673 (total: 263133)
+tracking-and-telemetry: 78244 (total: 339682)
 
-UNIQUE TOTAL: 2692032
-ALL DOMAINS: 3195424
+UNIQUE TOTAL: 2690559
+ALL DOMAINS: 3195784
 
 URL:
 ads | easylist.fork.txt | 56053
 ads | adservers.fork.txt | 42358
 ads | youtube.fork.txt | 24280
-ads | AdguardDNS.fork.txt | 209327
+ads | AdguardDNS.fork.txt | 212501
 ads | GoodbyeAds.fork.txt | 277767
 ads | youtubelist.fork.txt | 16841
 ads | AdguardMobileAds.fork.txt | 946
 extensions | adguard-host.fork.txt | 191095
 extensions | easy-privacy-host.fork.txt | 40642
-extensions | pro.fork.txt | 467492
+extensions | pro.fork.txt | 467389
 extensions | AdguardMobileSpyware.fork.txt | 1136
 extensions | adguarddns-justdomains.fork.txt | 48989
-extensions | big.fork.txt | 220968
+extensions | big.fork.txt | 212427
 fakenews | hosts.fork.txt | 2187
 fraud | hosts.fork.txt | 285196
-malicious | Malware.fork.txt | 871844
+malicious | Malware.fork.txt | 872167
 other | hosts.fork.txt | 85910
-other | KADhosts.fork.txt | 50861
+other | KADhosts.fork.txt | 49636
 other | hostfile.fork.txt | 1485
-other | domains-hosts.fork.txt | 129609
-phishing | Phishing-Angriffe.fork.txt | 146475
+other | domains-hosts.fork.txt | 129262
+phishing | Phishing-Angriffe.fork.txt | 146068
 phishing | phishing.fork.txt | 190190
 ransomware | ransomware.fork.txt | 1904
 redirect | redirect.fork.txt | 108685
@@ -54,7 +54,7 @@ social | snapchat.txt | 2269
 social | tiktok.txt | 3789
 spam | spam-mails.fork.txt | 175556
 spam | toxic-domains-whole.fork.txt | 87656
-tracking-and-telemetry | easyprivacy.fork.txt | 40707
+tracking-and-telemetry | easyprivacy.fork.txt | 40709
 tracking-and-telemetry | tracking.fork.txt | 134827
 tracking-and-telemetry | firstparty-trackers-hosts.txt | 15113
-tracking-and-telemetry | host.fork.txt | 250665
+tracking-and-telemetry | host.fork.txt | 251340

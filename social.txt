@@ -1,6 +1,6 @@
-# WYGENEROWANO: 2027-01-01 10:48:45
+# WYGENEROWANO: 2027-01-02 10:00:28
 # KATEGORIA: social
-# RAZEM: 4484
+# RAZEM: 4476
 
 0.0.0.0 0.europe-west2.gs.bmt.cognac.snapchat.com
 0.0.0.0 0.gs.bmp.cognac.snapchat.com
@@ -1958,7 +1958,6 @@
 0.0.0.0 lf16-muse-va.ibytedtos.com
 0.0.0.0 lf16-muse-va.ibytedtos.com.edgekey.net
 0.0.0.0 lf16-tcs.tiktokcdn.com
-0.0.0.0 lf16-tiktok-common.ibytedtos.com
 0.0.0.0 lf16-tiktok-common.ttwstatic.com
 0.0.0.0 lf16-tiktok-web.ttwstatic.com
 0.0.0.0 lf19-effectcdn-va.tiktokcdn.com
@@ -3138,7 +3137,6 @@
 0.0.0.0 sf-hs-sg.ibytedtos.com.edgekey.net
 0.0.0.0 sf-tb-sg.ibytedtos.com
 0.0.0.0 sf-tb-sg.ibytedtos.com.edgesuite.net
-0.0.0.0 sf-tk-sg.ibytedtos.com
 0.0.0.0 sf-tk-sg.ibytedtos.com.edgekey.net
 0.0.0.0 sf1-cdn-b-tos.pstatp.com.wsglb0.com
 0.0.0.0 sf1-dycdn-tos.pstatp.com
@@ -3166,13 +3164,9 @@
 0.0.0.0 sf16-ies-music.tiktokcdn.com
 0.0.0.0 sf16-lark-va.ibytedtos.com
 0.0.0.0 sf16-lark-va.ibytedtos.com.edgekey.net
-0.0.0.0 sf16-muse-va.ibytedtos.com
 0.0.0.0 sf16-muse-va.ibytedtos.com.edgekey.net
-0.0.0.0 sf16-passport-sg.ibytedtos.com
 0.0.0.0 sf16-passport-sg.ibytedtos.com.edgekey.net
-0.0.0.0 sf16-passport-va.ibytedtos.com
 0.0.0.0 sf16-passport-va.ibytedtos.com.edgekey.net
-0.0.0.0 sf16-scmcdn-va.ibytedtos.com
 0.0.0.0 sf16-secsvc-sg.ibytedtos.com
 0.0.0.0 sf16-security-sg.ibytedtos.com
 0.0.0.0 sf16-security-va.ibytedtos.com
@@ -3189,7 +3183,6 @@
 0.0.0.0 sf16-ttcdn-tos.ipstatp.com.edgesuite.net
 0.0.0.0 sf16-ttcdn-tos.pstatp.com
 0.0.0.0 sf16-ttcdn-tos.pstatp.com.edgesuite.net
-0.0.0.0 sf16-unpkg-va.ibytedtos.com
 0.0.0.0 sf16-va.tiktokcdn.com
 0.0.0.0 sf16-webcast-hypstarcdn.byteimg.com
 0.0.0.0 sf16-webcast-useast1a.muscdn.com
@@ -3203,7 +3196,6 @@
 0.0.0.0 sf16-webcast.tiktokcdn.com
 0.0.0.0 sf16-webcast.tiktokcdn.com.edgesuite.net
 0.0.0.0 sf16.tiktokcdn-us.com
-0.0.0.0 sf19-scmcdn-sg.ibytedtos.com
 0.0.0.0 sf19-va.tiktokcdn.com
 0.0.0.0 sf19-webcast.hypstarcdn.com
 0.0.0.0 sf19-webcast.muscdn.com
